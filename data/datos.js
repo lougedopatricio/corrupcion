@@ -20,7 +20,7 @@
  *           firme    = true | false | null (desconocido / no aplica)
  */
 window.DATOS = {
-  actualizado: "2026-11-08",
+  actualizado: "2026-11-19",
 
   partidos: {
     PSOE:    { nombre: "PSOE",                 color: "#E30613" },
@@ -47,6 +47,7 @@ window.DATOS = {
     ENSUNEIX:{ nombre: "Ens Uneix",            color: "#827717" },
     COMPROMIS:{ nombre: "Compromís",           color: "#E65100" },
     VOX:     { nombre: "Vox",                  color: "#63BE21" },
+    PR:      { nombre: "Partido Riojano",      color: "#F06292" },
     MIXTO:   { nombre: "Grupo Mixto / no adscrito", color: "#8A8F98" },
     NINGUNO: { nombre: "Sin partido / no consta", color: "#5F646C" }
   },
@@ -351,12 +352,14 @@ window.DATOS = {
     {
       id: "koldo_obra", nombre: "Caso Koldo — pieza de obra pública", inicio: 2025, ccaa: ["Nacional", "Navarra"],
       tribunal: "Tribunal Supremo (instrucción)",
-      descripcion: "Presuntas comisiones por la adjudicación de obra pública del Ministerio de Transportes y de Navarra. Santos Cerdán, ex secretario de Organización del PSOE, estuvo en prisión provisional de junio a noviembre de 2025. En 2026 Anticorrupción pidió prorrogar la instrucción.",
+      descripcion: "Presuntas comisiones por la adjudicación de obra pública del Ministerio de Transportes y de Navarra. Santos Cerdán, ex secretario de Organización del PSOE, estuvo en prisión provisional de junio a noviembre de 2025. En 2026 Anticorrupción pidió prorrogar la instrucción y, en noviembre de 2026, la UCO abrió una nueva pieza secreta sobre adjudicaciones de ADIF, con seis detenidos y registros en ADIF y en la casa de Ábalos en Valencia.",
       wiki: "Caso Koldo",
       fuentes: [
         { titulo: "La Fiscalía pide prisión provisional para Santos Cerdán", medio: "El Salto", url: "https://www.elsaltodiario.com/corrupcion/fiscalia-prision-provisional-santos-cerdan-corrupcion", tipo: "noticia" },
         { titulo: "Santos Cerdán surt de la presó", medio: "VilaWeb", url: "https://www.vilaweb.cat/noticies/santos-cerdan-surt-preso/", tipo: "noticia" },
-        { titulo: "Anticorrupción pide prorrogar una de las piezas del caso Koldo", medio: "Onda Vasca", url: "https://www.ondavasca.com/anticorrupcion-pide-prorrogar-una-de-las-piezas-del-caso-koldo-al-no-descartar-mas-imputaciones/", tipo: "noticia" }
+        { titulo: "Anticorrupción pide prorrogar una de las piezas del caso Koldo", medio: "Onda Vasca", url: "https://www.ondavasca.com/anticorrupcion-pide-prorrogar-una-de-las-piezas-del-caso-koldo-al-no-descartar-mas-imputaciones/", tipo: "noticia" },
+        { titulo: "La UCO detiene al exchófer de Sánchez y registra ADIF y la casa de Ábalos en Valencia", medio: "The Objective", url: "https://theobjective.com/espana/tribunales/2026-11-05/uco-operacion-nueva-pieza-secreta-caso-koldo/", tipo: "noticia" },
+        { titulo: "La UCO destapa 11 adjudicaciones del caso Koldo por 900 millones", medio: "Qué!", url: "https://www.que.es/2026/11/06/caso-koldo-adjudicaciones-uco/", tipo: "noticia" }
       ]
     },
     {
@@ -797,6 +800,198 @@ window.DATOS = {
         { titulo: "Aplazado a 2027 el juicio a Serrano por fraude", medio: "Demócrata", url: "https://www.democrata.es/tribunales/el-juicio-al-ex-portavoz-de-vox-en-andalucia-francisco-serrano-por-presunto-fraude-se-pospone-a-marzo-de-2027/", tipo: "noticia" },
         { titulo: "Francisco Serrano dimite tras la querella de la Fiscalía", medio: "The Objective", url: "https://theobjective.com/espana/2020-07-01/francisco-serrano-lider-de-vox-en-andalucia-dimite-tras-la-querella-de-la-fiscalia-por-fraude-de-subvenciones/", tipo: "noticia" }
       ]
+    },
+    /* ===================== Tercera ampliación (búsqueda nov. 2026) ===================== */
+    {
+      id: "fondos_reservados", nombre: "Caso de los fondos reservados", inicio: 1995, ccaa: ["Nacional"],
+      tribunal: "Audiencia Provincial de Madrid (2002) / Tribunal Supremo (2004)",
+      descripcion: "Desvío de fondos reservados del Ministerio del Interior en los gobiernos de Felipe González. La Audiencia de Madrid condenó en 2002 al ex secretario de Estado de Seguridad Rafael Vera por malversación continuada y absolvió a los exministros José Barrionuevo y José Luis Corcuera; el Supremo confirmó la condena de Vera en 2004.",
+      wiki: "Caso de los fondos reservados",
+      fuentes: [
+        { titulo: "Resolución del Tribunal Constitucional sobre el recurso de amparo de Rafael Vera", medio: "Tribunal Constitucional", url: "https://hj.tribunalconstitucional.es/HJ/es/Resolucion/GetDocumentResolucion/6908", tipo: "sentencia" }
+      ]
+    },
+    {
+      id: "nazari", nombre: "Operación Nazarí (Granada)", inicio: 2016, ccaa: ["Andalucía"],
+      tribunal: "Juzgado de lo Penal de Granada / Tribunal Supremo (2024)",
+      descripcion: "Investigación sobre presuntas irregularidades urbanísticas en el Ayuntamiento de Granada que llevó a la detención y dimisión del alcalde José Torres Hurtado en 2016. Las piezas juzgadas terminaron en absolución, confirmada por el Supremo en 2024, y el resto se archivó.",
+      wiki: "Operación Nazarí",
+      fuentes: [
+        { titulo: "El TS confirma la absolución del exalcalde del PP de Granada en el caso Nazarí", medio: "Moncloa.com", url: "https://www.moncloa.com/2024/05/23/ts-absolucio-exalcalde-granada-2620683/", tipo: "noticia" },
+        { titulo: "La justicia exculpa al exalcalde de Granada al que Rajoy obligó a dimitir por corrupción", medio: "The Objective", url: "https://theobjective.com/espana/tribunales/2023-07-19/la-justicia-exculpa-al-exalcalde-de-granada-al-que-rajoy-obligo-a-dimitir-por-corrupcion/", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "serrallo", nombre: "Caso Serrallo (Granada)", inicio: 2014, ccaa: ["Andalucía"],
+      tribunal: "Audiencia de Granada (2020) / Tribunal Supremo",
+      descripcion: "Prevaricación urbanística en una operación en la zona del Serrallo. La Audiencia absolvió al exalcalde Torres Hurtado, pero inhabilitó a su exconcejala de Urbanismo Isabel Nieto y a otros dos acusados; el Supremo confirmó las inhabilitaciones.",
+      wiki: "José Torres Hurtado",
+      fuentes: [
+        { titulo: "El Tribunal Supremo confirma las penas de inhabilitación a tres condenados por el caso Serrallo", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-penas-de-inhabilitacion-que-impuso-la-Audiencia-de-Granada-a-tres-condenados-por-el-caso--Serrallo-", tipo: "sentencia" },
+        { titulo: "El exalcalde de Granada sale absuelto, pero inhabilitan a su concejala de Urbanismo", medio: "Moncloa.com", url: "https://www.moncloa.com/2020/07/21/exalcalde-granada-absuelto-serrallo-274274/", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "tele7", nombre: "Caso Tele7 (Gandía)", inicio: 2016, ccaa: ["C. Valenciana"],
+      tribunal: "Audiencia de Valencia (2023) / Tribunal Supremo (2026)",
+      descripcion: "Presunta malversación en contratos con una televisión local durante el mandato del alcalde de Gandía Arturo Torró. Condenado en 2023 a 3 años y medio, fue asesinado en febrero de 2025 en un crimen sin resolver; en junio de 2026 el Supremo le absolvió a título póstumo.",
+      wiki: "Arturo Torró",
+      fuentes: [
+        { titulo: "El Tribunal Supremo absuelve a Arturo Torró un año después de su muerte", medio: "El Español", url: "https://www.elespanol.com/valencia/20260630/tribunal-supremo-absuelve-arturo-torro-condena-anos-medio-carcel-ano-despues-muerte/1003744305158_0.html", tipo: "noticia" },
+        { titulo: "La Audiencia condena a tres años y medio de prisión a Arturo Torró por el caso Tele7", medio: "Valencia Plaza", url: "https://valenciaplaza.com/audiencia-condena-exalcalde-gandia-caso-tele7", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "linares_sobresueldos", nombre: "Sobresueldos del alcalde de Linares", inicio: 2018, ccaa: ["Andalucía"],
+      tribunal: "TSJ de Andalucía / Tribunal Supremo (2025)",
+      descripcion: "El exalcalde socialista de Linares Juan Fernández cobró 125.377 euros de cuentas del grupo municipal socialista mediante cheques al portador. El Supremo confirmó 3 años de prisión y 7 de inhabilitación por malversación; en 2026 el Gobierno le concedió un indulto parcial.",
+      wiki: "Linares",
+      fuentes: [
+        { titulo: "El Tribunal Supremo confirma tres años de prisión al exalcalde de Linares por cobrar más de 125.000 euros de sobresueldos", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-tres-anos-de-prision-al-exalcalde-de-Linares-por-cobrar-mas-de-125-000-euros-de--sobresueldos-", tipo: "sentencia" },
+        { titulo: "El Supremo confirma tres años de prisión al exalcalde socialista de Linares", medio: "El Debate", url: "https://www.eldebate.com/espana/andalucia/20250703/supremo-confirma-tres-anos-prision-exalcalde-socialista-linares-cobro-sobresueldos_313750.html", tipo: "noticia" },
+        { titulo: "Juan Fernández, el alcalde socialista indultado", medio: "El Debate", url: "https://www.eldebate.com/espana/andalucia/20260729/juan-fernandez-alcalde-socialista-indultado-sanchez-llamo-babosas-jueces-condenaron_444716.html", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "villa_soma", nombre: "Caso Villa (SOMA-UGT)", inicio: 2014, ccaa: ["Asturias"],
+      tribunal: "Audiencia Provincial de Asturias (2018) / Tribunal Supremo (2020)",
+      descripcion: "José Ángel Fernández Villa, histórico líder del sindicato minero SOMA-UGT y exdiputado y dirigente del PSOE, fue condenado a 3 años por apropiarse de fondos del sindicato entre 1989 y 2012. No son fondos públicos, pero el caso se incluye por su peso político; el PSOE inició su expulsión en 2014.",
+      wiki: "José Ángel Fernández Villa",
+      fuentes: [
+        { titulo: "El Supremo confirma 3 años de prisión para el exlíder del SOMA-UGT Fernández Villa", medio: "Iustel / Diario del Derecho", url: "https://www.iustel.com/diario_del_derecho_municipal/noticia.asp?ref_iustel=1201244", tipo: "noticia" },
+        { titulo: "El exlíder sindical y exdiputado del PSOE Fernández Villa, condenado a 3 años de prisión", medio: "OKdiario", url: "https://okdiario.com/espana/exlider-sindical-exdiputado-del-psoe-fernandez-villa-condenado-3-anos-prision-3135583", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "brugal_vega_baja", nombre: "Brugal: plan de residuos de la Vega Baja", inicio: 2007, ccaa: ["C. Valenciana"],
+      tribunal: "Audiencia Provincial de Alicante (2024) — recurrible",
+      descripcion: "Pieza del caso Brugal sobre el presunto amaño del plan zonal de residuos de la Vega Baja. En octubre de 2024 la Audiencia absolvió a los 13 acusados, entre ellos el expresidente de la Diputación de Alicante José Joaquín Ripoll, para quien la Fiscalía pedía 16 años.",
+      wiki: "Caso Brugal",
+      fuentes: [
+        { titulo: "La Audiencia de Alicante absuelve a los 13 acusados por la adjudicación del Plan Zonal de Residuos de la Vega Baja", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Alicante-absuelve-a-los-13-acusados-por-la-adjudicacion-del-Plan-Zonal-de-Residuos-de-la-Vega-Baja", tipo: "sentencia" },
+        { titulo: "La Audiencia absuelve a los 13 acusados por el plan zonal de residuos de la Vega Baja", medio: "Alicante Plaza", url: "https://alicanteplaza.es/audiencia-absuelve-13-acusados-plan-zonal-residuos-vega-baja", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "brugal_orihuela", nombre: "Brugal: contrata de basuras de Orihuela", inicio: 2007, ccaa: ["C. Valenciana"],
+      tribunal: "Audiencia Provincial de Alicante (enero de 2026) — recurrida al Supremo",
+      descripcion: "Pieza matriz del caso Brugal sobre la contrata de basuras de Orihuela. Tras una primera absolución por la nulidad de las escuchas, la Audiencia condenó en enero de 2026 a 9 de los 33 acusados, entre ellos la exalcaldesa Mónica Lorente y el empresario Ángel Fenoll. Anticorrupción recurre.",
+      wiki: "Caso Brugal",
+      fuentes: [
+        { titulo: "La Audiencia de Alicante condena a 9 de los 33 acusados en la pieza matriz del caso Brugal", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-de-Alicante-condena-a-9-de-los-33-a-acusados-en-la-pieza-matriz-del--caso-Brugal---relativa-al-contrato-de-basuras-de-Orihuela", tipo: "sentencia" },
+        { titulo: "Condenan a nueve acusados de la pieza matriz del caso Brugal", medio: "El Español", url: "https://www.elespanol.com/alacant/vega-baixa/20260112/condenan-acusados-pieza-matriz-caso-brugal-relativa-contrato-basuras-orihuela/1003744086391_0.html", tipo: "noticia" },
+        { titulo: "La sentencia de Brugal avala los audios del 'capo' de la basura de Orihuela", medio: "elDiario.es", url: "https://www.eldiario.es/comunitat-valenciana/sentencia-brugal-avala-audios-capo-basura-orihuela-detectives-balnearios-presiones-zaplana-camps_1_12930678.html", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "brugal_calp", nombre: "Brugal: basuras de Calp", inicio: 2007, ccaa: ["C. Valenciana"],
+      tribunal: "Audiencia Provincial de Alicante / Tribunal Supremo (2026, ordena nueva sentencia)",
+      descripcion: "Pago de sobornos por el contrato de basuras de Calp. La Audiencia condenó a un exalcalde y a dos exconcejales del PP, pero en marzo de 2026 el Supremo anuló la sentencia y ordenó dictar otra porque se había anulado indebidamente una escucha.",
+      wiki: "Caso Brugal",
+      fuentes: [
+        { titulo: "La Audiencia de Alicante condena a cinco acusados por los sobornos del contrato de basuras de Calpe", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Alicante-condena-a-cinco-acusados-y-absuelve-a-otros-tres-por-el-pago-de-sobornos-en-la-adjudicacion-del-contrato-de-basuras-de-Calpe-", tipo: "sentencia" },
+        { titulo: "El Supremo ordena repetir la sentencia del exalcalde y dos exconcejales de Calp", medio: "ESdiario", url: "https://www.esdiario.com/comunidad-valenciana/alicante/260303/181336/supremo-ordena-repetir-sentencia-exalcalde-dos-exconcejales-calp-caso-brugal.html", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "clotilde", nombre: "Caso Clotilde (Lloret de Mar)", inicio: 2013, ccaa: ["Cataluña"],
+      tribunal: "TSJ de Cataluña",
+      descripcion: "Derivada de una investigación sobre blanqueo de la mafia rusa en Lloret de Mar. El exalcalde y exdiputado de CiU Xavier Crespo fue condenado a 9 años y medio de inhabilitación y multa por prevaricación y cohecho, por favorecer la transformación de la plaza de toros en un centro comercial.",
+      wiki: "Caso Clotilde",
+      fuentes: [
+        { titulo: "Anticorrupción relaciona al exalcalde de Lloret, Xavier Crespo, con la trama de la mafia rusa", medio: "elDiario.es", url: "https://www.eldiario.es/catalunya/anticorrupcion-relaciona-lloret-xavier-crespo_1_5572472.amp.html", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "innova", nombre: "Caso Innova (Reus)", inicio: 2013, ccaa: ["Cataluña"],
+      tribunal: "Audiencia de Tarragona (juicio en 2026)",
+      descripcion: "Presuntas irregularidades en el holding sanitario municipal Innova del Ayuntamiento de Reus. El Tribunal de Cuentas exculpó al exalcalde Lluís Miquel Pérez en la vía contable; en la vía penal la Fiscalía le pide 10 años y el juicio se celebra en 2026, en el que dos acusados han pactado con la Fiscalía.",
+      wiki: "Caso Innova",
+      fuentes: [
+        { titulo: "La Fiscalia demana 10 anys de presó per a l'exalcalde de Reus Lluís Miquel Pérez", medio: "Diari Més", url: "https://www.diarimes.com/ca/reus/170518/la-fiscalia-demana-anys-preso-per-exalcalde-reus-lluis-miquel-perez-pel-cas-innova_30523.html", tipo: "noticia" },
+        { titulo: "Caso Innova: el exalcalde de Reus Carles Pellicer declara", medio: "Diari de Tarragona", url: "https://www.diaridetarragona.com/reus/262651/caso-innova-exalcalde-reus-carles-pellicer-declara-han-localizado.html", tipo: "noticia" },
+        { titulo: "El Tribunal de Cuentas condena a Prat y exculpa a Pérez por el caso Innova", medio: "Diari de Tarragona", url: "https://www.diaridetarragona.com/reus/112867/el-tribunal-de-cuentas-condena-a-prat-y-exculpa-a-perez-por-el-caso-innova-20170718-0057-kldt201707180057.html", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "son_espases", nombre: "Caso Son Espases", inicio: 2012, ccaa: ["Baleares"],
+      tribunal: "Audiencia Provincial de Baleares (2019) / Tribunal Supremo (2021)",
+      descripcion: "Amaño de la adjudicación de las obras del hospital de Son Espases (Palma). Jaume Matas fue condenado a 10 meses de prisión por prevaricación, fraude y tráfico de influencias; el Supremo lo confirmó en 2021.",
+      wiki: "Caso Son Espases",
+      fuentes: [
+        { titulo: "Condenado el expresidente balear Jaume Matas por el caso Son Espases", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenado-el-expresidente-balear-Jaume-Matas-por-el-caso--Son-Espases-", tipo: "sentencia" },
+        { titulo: "El Supremo confirma la condena por tráfico de influencias a Jaume Matas por el caso Son Espases", medio: "El Independiente", url: "https://www.elindependiente.com/espana/tribunales/2021/11/02/el-supremo-confirma-la-condena-por-trafico-de-influencias-a-jaume-matas-por-el-caso-son-espases/", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "maquillaje", nombre: "Caso Maquillaje (Video U)", inicio: 2009, ccaa: ["Baleares"],
+      tribunal: "Audiencia de Palma (2012) / Tribunal Supremo (2013)",
+      descripcion: "Desvío de fondos del Consell de Mallorca hacia la productora audiovisual Video U, controlada por el entorno de Unió Mallorquina. Maria Antònia Munar fue condenada a 5 años y medio y Miquel Nadal a 2 años y 7 meses; el Supremo confirmó ambas penas.",
+      wiki: "Caso Maquillaje",
+      fuentes: [
+        { titulo: "La Audiencia de Palma condena a la ex presidenta de Unió Mallorquina a cinco años y medio de cárcel", medio: "CGPJ — TSJ Baleares", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Palma-condena-a-la-ex-presidenta-de-Unio-Mallorquina-a-cinco-anos-y-medio-de-carcel", tipo: "sentencia" },
+        { titulo: "El TS confirma la pena de 5 años y medio para Munar", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/gl/Poder-Xudicial/Novidades/TS-confirma-la-pena-de-5-anos-y-medio-para-Munar--ex-presidenta-del-Consell-de-Mallorca--por-malversacion--prevaricacion--fraude-y-falsedad", tipo: "sentencia" }
+      ]
+    },
+    {
+      id: "voltor", nombre: "Caso Voltor", inicio: 2009, ccaa: ["Baleares"],
+      tribunal: "Audiencia de Palma (2012) / Tribunal Supremo",
+      descripcion: "Desvío de fondos públicos de la Conselleria de Turismo balear a empresas vinculadas a Unió Mallorquina. El exconseller Miquel Nadal fue condenado a 4 años de prisión por malversación y entró en la cárcel tras confirmarlo el Supremo.",
+      wiki: "Caso Voltor",
+      fuentes: [
+        { titulo: "La Audiencia de Palma condena al ex conseller de Turismo y ex dirigente de UM a 4 años de cárcel por el caso Voltor", medio: "CGPJ — TSJ Baleares", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Documentos-de-Interes/La-Audiencia-de-Palma-condena-a-ex-conseller-de-Turismo-y-ex-dirigente-de-UM-a-4-anos-de-carcel-por-el-caso-Voltor", tipo: "sentencia" },
+        { titulo: "Confirmada la condena de cuatro años de cárcel a Miquel Nadal", medio: "Periódico de Ibiza", url: "https://www.periodicodeibiza.es/pitiusas/ibiza/2013/07/23/104538/confirmada-condena-anos-carcel-miquel-nadal.html", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "ciempozuelos", nombre: "Caso Ciempozuelos", inicio: 2006, ccaa: ["Madrid"],
+      tribunal: "Audiencia Provincial de Madrid / Tribunal Supremo",
+      descripcion: "Investigación sobre ingresos de origen supuestamente urbanístico de los exalcaldes socialistas de Ciempozuelos. La Audiencia los absolvió, pero el Supremo, a recurso de la Fiscalía y del PSOE, condenó a Pedro Torrejón y Joaquín Tejeiro a un año de prisión por falsedad en documento mercantil.",
+      wiki: "Caso Ciempozuelos",
+      fuentes: [
+        { titulo: "El Tribunal Supremo condena a un año de prisión a dos exalcaldes de Ciempozuelos por falsedad", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-un-ano-de-prision-a-dos-exalcaldes-de-Ciempozuelos--Madrid--por-falsedad-en-documento-mercantil", tipo: "sentencia" }
+      ]
+    },
+    {
+      id: "punica_cofely", nombre: "Púnica: contratos de eficiencia energética (Cofely)", inicio: 2014, ccaa: ["Madrid"],
+      tribunal: "Audiencia Nacional (diciembre de 2025) — recurrible",
+      descripcion: "Pieza de la Púnica sobre contratos de eficiencia energética adjudicados a Cofely en ayuntamientos madrileños entre 2012 y 2014 a cambio de comisiones. La Audiencia Nacional condenó a 29 personas, entre ellas seis exalcaldes (cinco del PP y uno del PSOE, según la prensa), con penas de hasta 8 años.",
+      wiki: "Operación Púnica",
+      fuentes: [
+        { titulo: "La Audiencia Nacional condena a seis exalcaldes de la Comunidad de Madrid por prácticas corruptas con Cofely", medio: "Público", url: "https://www.publico.es/politica/tribunales/audiencia-nacional-condena-seis-exalcaldes-comunidad-madrid-practicas-corruptas-contratos-punica-cofely.html", tipo: "noticia" },
+        { titulo: "La Audiencia Nacional dicta sentencia contra 29 personas en el mayor pelotazo de la trama Púnica", medio: "Infobae", url: "https://www.infobae.com/espana/2025/12/22/la-audiencia-nacional-dicta-sentencia-contra-29-personas-en-el-mayor-pelotazo-de-la-trama-punica-condena-a-cinco-exalcaldes-del-pp-uno-del-psoe-y-otro-de-un-partido-local/", tipo: "noticia" },
+        { titulo: "Condenados seis exalcaldes de la Comunidad de Madrid por la trama de la Púnica", medio: "Telemadrid", url: "https://www.telemadrid.es/noticias/madrid/Condenados-seis-exalcaldes-de-la-Comunidad-de-Madrid-por-la-trama-de-la-Punica-0-2845815421--20251222054536.html", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "punica_murcia", nombre: "Púnica: rama murciana", inicio: 2014, ccaa: ["Murcia"],
+      tribunal: "Audiencia Nacional (septiembre de 2025) — recurrible",
+      descripcion: "Contratos de reputación online y servicios de la trama Púnica con instituciones de la Región de Murcia. Una década después, la Audiencia Nacional condenó a nueve personas, con penas de hasta 4 años, entre ellas el exconsejero Juan Carlos Ruiz.",
+      wiki: "Operación Púnica",
+      fuentes: [
+        { titulo: "La trama murciana del caso Púnica acaba con nueve condenados una década después", medio: "elDiario.es", url: "https://www.eldiario.es/murcia/politica/trama-murciana-caso-punica-acaba-nueve-condenados-decada-despues_1_12587138.html", tipo: "noticia" },
+        { titulo: "La Audiencia Nacional impone hasta cuatro años de cárcel en la trama murciana del caso Púnica", medio: "El Debate", url: "https://www.eldebate.com/espana/20250909/audiencia-nacional-impone-hasta-cuatro-anos-carcel-trama-murciana-caso-punica_332666.html", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "logrono_turismo", nombre: "Caso Logroño Turismo", inicio: 2012, ccaa: ["La Rioja"],
+      tribunal: "Audiencia Provincial de La Rioja (2021, por conformidad)",
+      descripcion: "Adjudicaciones irregulares desde 2008 en el área de turismo del Ayuntamiento de Logroño. El exconcejal del Partido Riojano Ángel Varea aceptó año y medio de prisión, multa y 7 años de inhabilitación.",
+      wiki: "Partido Riojano",
+      fuentes: [
+        { titulo: "Caso Logroño Turismo: prisión para el exconcejal tras un acuerdo de conformidad", medio: "Nueve Cuatro Uno", url: "https://nuevecuatrouno.com/2021/05/24/caso-logrono-turismo-prision-carcel-ayuntamiento/", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "begona", nombre: "Caso Begoña Gómez", inicio: 2024, ccaa: ["Madrid", "Nacional"],
+      tribunal: "Juzgado de Instrucción n.º 41 de Madrid / Audiencia Provincial (jurado)",
+      descripcion: "Investigación a la esposa del presidente del Gobierno por presunto tráfico de influencias y malversación, esta última ligada a la actividad de su asistente en La Moncloa. En septiembre de 2026 el juez Peinado acordó abrir juicio ante un jurado popular. El Gobierno habla de persecución judicial.",
+      wiki: "Begoña Gómez",
+      fuentes: [
+        { titulo: "Begoña Gómez irá a juicio por tráfico de influencias y malversación", medio: "Euronews", url: "https://es.euronews.com/2026/09/21/begona-gomez-juicio-trafico-influencias-malversacion", tipo: "noticia" },
+        { titulo: "El juez Peinado cierra la instrucción y procesa a Begoña Gómez por 4 delitos", medio: "Euronews", url: "https://es.euronews.com/2026/04/13/el-juez-peinado-cierra-la-instruccion-y-procesa-a-begona-gomez-por-4-delitos", tipo: "noticia" },
+        { titulo: "Peinado envía a juicio a Begoña Gómez por malversación y tráfico de influencias", medio: "Ara", url: "https://es.ara.cat/politica/peinado-envia-juicio-begona-gomez-malversacion-trafico-influencias_1_5856301.amp.html", tipo: "noticia" }
+      ]
     }
   ],
 
@@ -932,7 +1127,8 @@ window.DATOS = {
       historial: [{ partido: "PP" }],
       casos: [
         { caso: "palma_arena", partido: "PP", estado: "condenado", firme: true, anio: 2013, detalle: "Condenado por tráfico de influencias en una de las piezas." },
-        { caso: "noos", partido: "PP", estado: "condenado", firme: true, anio: 2018, detalle: "Condenado por las adjudicaciones al Instituto Nóos." }
+        { caso: "noos", partido: "PP", estado: "condenado", firme: true, anio: 2018, detalle: "Condenado por las adjudicaciones al Instituto Nóos." },
+        { caso: "son_espases", partido: "PP", estado: "condenado", firme: true, anio: 2021, detalle: "Condenado a 10 meses de prisión por prevaricación, fraude y tráfico de influencias; confirmado por el Supremo en 2021." }
       ] },
 
     { id: "hidalgo", nombre: "Eugenio Hidalgo", cargo: "Exalcalde de Andratx", ccaa: "Baleares", partidoActual: "NINGUNO",
@@ -957,7 +1153,10 @@ window.DATOS = {
 
     { id: "boza", nombre: "José Carlos Boza", cargo: "Exalcalde de Valdemoro", ccaa: "Madrid", partidoActual: "NINGUNO",
       historial: [{ partido: "PP" }],
-      casos: [{ caso: "punica", partido: "PP", estado: "condenado", firme: false, anio: 2026, detalle: "Condenado a 4 años de prisión (pieza 7, julio de 2026)." }] },
+      casos: [
+        { caso: "punica", partido: "PP", estado: "condenado", firme: false, anio: 2026, detalle: "Condenado a 4 años de prisión (pieza 7, julio de 2026)." },
+        { caso: "punica_cofely", partido: "PP", estado: "absuelto", firme: null, anio: 2025, detalle: "Absuelto en la pieza de Cofely (diciembre de 2025)." }
+      ] },
 
     { id: "jm_moreno", nombre: "José Miguel Moreno", cargo: "Exalcalde de Valdemoro", ccaa: "Madrid", partidoActual: "NINGUNO",
       historial: [{ partido: "PP" }],
@@ -1063,7 +1262,10 @@ window.DATOS = {
 
     { id: "munar", nombre: "Maria Antònia Munar", cargo: "Expresidenta del Consell de Mallorca y del Parlament balear", ccaa: "Baleares", partidoActual: "NINGUNO",
       historial: [{ partido: "UM" }],
-      casos: [{ caso: "can_domenge", partido: "UM", estado: "condenado", firme: true, anio: 2014, detalle: "Condenada a prisión; acumula varias condenas por corrupción." }] },
+      casos: [
+        { caso: "can_domenge", partido: "UM", estado: "condenado", firme: true, anio: 2014, detalle: "Condenada a prisión; acumula varias condenas por corrupción." },
+        { caso: "maquillaje", partido: "UM", estado: "condenado", firme: true, anio: 2013, detalle: "Condenada a 5 años y medio de prisión; confirmado por el Supremo en 2013." }
+      ] },
 
     { id: "moral_santin", nombre: "José Antonio Moral Santín", cargo: "Exconsejero de Caja Madrid a propuesta de IU", ccaa: "Madrid", partidoActual: "NINGUNO",
       historial: [{ partido: "IU" }],
@@ -1282,6 +1484,119 @@ window.DATOS = {
 
     { id: "fco_serrano", nombre: "Francisco Serrano", cargo: "Exportavoz de Vox en el Parlamento de Andalucía", ccaa: "Andalucía", partidoActual: "NINGUNO",
       historial: [{ partido: "VOX", hasta: 2020 }],
-      casos: [{ caso: "serrano_prestamo", partido: "NINGUNO", estado: "juicio", firme: null, anio: 2027, detalle: "Hechos de 2016, como empresario y antes de entrar en Vox. Juicio fijado para marzo de 2027; niega los hechos." }] }
+      casos: [{ caso: "serrano_prestamo", partido: "NINGUNO", estado: "juicio", firme: null, anio: 2027, detalle: "Hechos de 2016, como empresario y antes de entrar en Vox. Juicio fijado para marzo de 2027; niega los hechos." }] },
+
+    /* ===================== Tercera ampliación (búsqueda nov. 2026) ===================== */
+    { id: "vera", nombre: "Rafael Vera", cargo: "Ex secretario de Estado de Seguridad", ccaa: "Nacional", partidoActual: "NINGUNO",
+      historial: [{ partido: "PSOE" }],
+      casos: [{ caso: "fondos_reservados", partido: "PSOE", estado: "condenado", firme: true, anio: 2004, detalle: "Condenado por malversación continuada de fondos reservados; el Supremo desestimó su recurso en 2004." }] },
+
+    { id: "barrionuevo", nombre: "José Barrionuevo", cargo: "Exministro del Interior", ccaa: "Nacional", partidoActual: "NINGUNO",
+      historial: [{ partido: "PSOE" }],
+      casos: [{ caso: "fondos_reservados", partido: "PSOE", estado: "absuelto", firme: null, anio: 2002, detalle: "Absuelto: el tribunal no consideró probado que se quedara con fondos reservados." }] },
+
+    { id: "corcuera", nombre: "José Luis Corcuera", cargo: "Exministro del Interior", ccaa: "Nacional", partidoActual: "NINGUNO",
+      historial: [{ partido: "PSOE" }],
+      casos: [{ caso: "fondos_reservados", partido: "PSOE", estado: "absuelto", firme: null, anio: 2002, detalle: "Absuelto en el juicio de los fondos reservados." }] },
+
+    { id: "torres_hurtado", nombre: "José Torres Hurtado", cargo: "Exalcalde de Granada", ccaa: "Andalucía", partidoActual: "NINGUNO",
+      historial: [{ partido: "PP" }],
+      casos: [
+        { caso: "nazari", partido: "PP", estado: "absuelto", firme: true, anio: 2024, detalle: "Detenido y dimitido en 2016; absuelto en las piezas juzgadas (confirmado por el Supremo en 2024) y archivadas las demás." },
+        { caso: "serrallo", partido: "PP", estado: "absuelto", firme: null, anio: 2020, detalle: "Absuelto por la Audiencia de Granada." }
+      ] },
+
+    { id: "isabel_nieto", nombre: "Isabel Nieto", cargo: "Exconcejala de Urbanismo de Granada", ccaa: "Andalucía", partidoActual: "NINGUNO",
+      historial: [{ partido: "PP" }],
+      casos: [
+        { caso: "serrallo", partido: "PP", estado: "condenado", firme: true, anio: 2021, detalle: "Condenada a inhabilitación por prevaricación urbanística; confirmada por el Supremo." },
+        { caso: "nazari", partido: "PP", estado: "absuelto", firme: true, anio: 2024, detalle: "Absuelta en la pieza Obispo Hurtado; el Supremo rechazó el recurso." }
+      ] },
+
+    { id: "torro", nombre: "Arturo Torró", cargo: "Exalcalde de Gandía", ccaa: "C. Valenciana", partidoActual: "PP",
+      historial: [{ partido: "PP" }],
+      casos: [{ caso: "tele7", partido: "PP", estado: "absuelto", firme: true, anio: 2026, detalle: "Condenado en 2023 a 3 años y medio; asesinado en febrero de 2025, el Supremo le absolvió a título póstumo en junio de 2026." }] },
+
+    { id: "juan_fernandez_linares", nombre: "Juan Fernández", cargo: "Exalcalde de Linares", ccaa: "Andalucía", partidoActual: "NINGUNO",
+      historial: [{ partido: "PSOE" }],
+      casos: [{ caso: "linares_sobresueldos", partido: "PSOE", estado: "condenado", firme: true, anio: 2025, detalle: "Condenado a 3 años de prisión y 7 de inhabilitación por malversación; indulto parcial en 2026 que conmuta la prisión por 2 años y mantiene la inhabilitación." }] },
+
+    { id: "fernandez_villa", nombre: "José Ángel Fernández Villa", cargo: "Ex secretario general del SOMA-UGT y exdiputado autonómico", ccaa: "Asturias", partidoActual: "NINGUNO",
+      historial: [{ partido: "PSOE", hasta: 2014 }],
+      casos: [{ caso: "villa_soma", partido: "PSOE", estado: "condenado", firme: true, anio: 2020, detalle: "Condenado a 3 años de prisión e indemnizar al sindicato con 431.330 euros por apropiación indebida (fondos sindicales)." }] },
+
+    { id: "ripoll", nombre: "José Joaquín Ripoll", cargo: "Expresidente de la Diputación de Alicante", ccaa: "C. Valenciana", partidoActual: "NINGUNO",
+      historial: [{ partido: "PP" }],
+      casos: [{ caso: "brugal_vega_baja", partido: "PP", estado: "absuelto", firme: null, anio: 2024, detalle: "Absuelto en octubre de 2024; la sentencia es recurrible en casación." }] },
+
+    { id: "monica_lorente", nombre: "Mónica Lorente", cargo: "Exalcaldesa de Orihuela", ccaa: "C. Valenciana", partidoActual: "NINGUNO",
+      historial: [{ partido: "PP" }],
+      casos: [
+        { caso: "brugal_orihuela", partido: "PP", estado: "condenado", firme: false, anio: 2026, detalle: "Condenada en enero de 2026 a 4 meses de prisión y 20 de inhabilitación por prevaricación y fraude; recurrible." },
+        { caso: "brugal_vega_baja", partido: "PP", estado: "absuelto", firme: null, anio: 2024, detalle: "Absuelta junto al resto de acusados." }
+      ] },
+
+    { id: "morato", nombre: "Javier Morató", cargo: "Exalcalde de Calp", ccaa: "C. Valenciana", partidoActual: "NINGUNO",
+      historial: [{ partido: "PP" }],
+      casos: [{ caso: "brugal_calp", partido: "PP", estado: "juicio", firme: null, anio: 2026, detalle: "Condenado por la Audiencia, pero el Supremo anuló la sentencia en 2026 y ordenó dictar una nueva." }] },
+
+    { id: "xavier_crespo", nombre: "Xavier Crespo", cargo: "Exalcalde de Lloret de Mar y exdiputado", ccaa: "Cataluña", partidoActual: "NINGUNO",
+      historial: [{ partido: "CDC" }],
+      casos: [{ caso: "clotilde", partido: "CDC", estado: "condenado", firme: null, anio: 2016, detalle: "Condenado a 9 años y medio de inhabilitación y 450.000 euros de multa por prevaricación y cohecho." }] },
+
+    { id: "lluis_miquel_perez", nombre: "Lluís Miquel Pérez", cargo: "Exalcalde de Reus", ccaa: "Cataluña", partidoActual: "NINGUNO",
+      historial: [{ partido: "PSC" }],
+      casos: [{ caso: "innova", partido: "PSC", estado: "juicio", firme: null, anio: 2026, detalle: "Juzgado en 2026; la Fiscalía le pide 10 años. El Tribunal de Cuentas le exculpó de responsabilidad contable." }] },
+
+    { id: "miquel_nadal", nombre: "Miquel Nadal", cargo: "Exconseller de Turismo y ex vicepresidente del Consell de Mallorca", ccaa: "Baleares", partidoActual: "NINGUNO",
+      historial: [{ partido: "UM" }],
+      casos: [
+        { caso: "voltor", partido: "UM", estado: "condenado", firme: true, anio: 2013, detalle: "Condenado a 4 años de prisión por malversación; ingresó en la cárcel." },
+        { caso: "maquillaje", partido: "UM", estado: "condenado", firme: true, anio: 2013, detalle: "Condenado a 2 años y 7 meses; confirmado por el Supremo." }
+      ] },
+
+    { id: "pedro_torrejon", nombre: "Pedro Torrejón", cargo: "Exalcalde de Ciempozuelos", ccaa: "Madrid", partidoActual: "NINGUNO",
+      historial: [{ partido: "PSOE" }],
+      casos: [{ caso: "ciempozuelos", partido: "PSOE", estado: "condenado", firme: true, anio: 2015, detalle: "Absuelto por la Audiencia y condenado por el Supremo a 1 año de prisión por falsedad en documento mercantil." }] },
+
+    { id: "tejeiro", nombre: "Joaquín Tejeiro", cargo: "Exalcalde de Ciempozuelos", ccaa: "Madrid", partidoActual: "NINGUNO",
+      historial: [{ partido: "PSOE" }],
+      casos: [{ caso: "ciempozuelos", partido: "PSOE", estado: "condenado", firme: true, anio: 2015, detalle: "Condenado por el Supremo a 1 año de prisión por falsedad en documento mercantil." }] },
+
+    { id: "fraile", nombre: "José María Fraile", cargo: "Exalcalde de Parla", ccaa: "Madrid", partidoActual: "NINGUNO",
+      historial: [{ partido: "PSOE" }],
+      casos: [{ caso: "punica_cofely", partido: "PSOE", estado: "condenado", firme: false, anio: 2025, detalle: "Condenado a 2 años de prisión (diciembre de 2025); recurrible." }] },
+
+    { id: "estrada", nombre: "Carlos Alberto Estrada", cargo: "Exalcalde de Moraleja de Enmedio", ccaa: "Madrid", partidoActual: "NINGUNO",
+      historial: [{ partido: "PP" }],
+      casos: [{ caso: "punica_cofely", partido: "PP", estado: "condenado", firme: false, anio: 2025, detalle: "Condenado a 4 años y medio de prisión (diciembre de 2025); recurrible." }] },
+
+    { id: "utrilla", nombre: "Mario Utrilla", cargo: "Exalcalde de Sevilla la Nueva", ccaa: "Madrid", partidoActual: "NINGUNO",
+      historial: [{ partido: "PP" }],
+      casos: [{ caso: "punica_cofely", partido: "PP", estado: "condenado", firme: false, anio: 2025, detalle: "Condenado en diciembre de 2025; recurrible." }] },
+
+    { id: "daniel_ortiz", nombre: "Daniel Ortiz", cargo: "Exalcalde de Móstoles", ccaa: "Madrid", partidoActual: "NINGUNO",
+      historial: [{ partido: "PP" }],
+      casos: [{ caso: "punica_cofely", partido: "PP", estado: "condenado", firme: false, anio: 2025, detalle: "Condenado en diciembre de 2025; recurrible. Fue detenido en la operación Púnica en 2014." }] },
+
+    { id: "agustin_juarez", nombre: "Agustín Juárez", cargo: "Exalcalde de Collado Villalba", ccaa: "Madrid", partidoActual: "NINGUNO",
+      historial: [{ partido: "PP" }],
+      casos: [{ caso: "punica_cofely", partido: "PP", estado: "condenado", firme: false, anio: 2025, detalle: "Condenado en diciembre de 2025; recurrible." }] },
+
+    { id: "jc_ruiz", nombre: "Juan Carlos Ruiz", cargo: "Exconsejero del Gobierno de la Región de Murcia", ccaa: "Murcia", partidoActual: "NINGUNO",
+      historial: [{ partido: "PP" }],
+      casos: [{ caso: "punica_murcia", partido: "PP", estado: "condenado", firme: false, anio: 2025, detalle: "Condenado a 4 años de prisión (septiembre de 2025); recurrible." }] },
+
+    { id: "varea", nombre: "Ángel Varea", cargo: "Exconcejal del Ayuntamiento de Logroño", ccaa: "La Rioja", partidoActual: "NINGUNO",
+      historial: [{ partido: "PR" }],
+      casos: [{ caso: "logrono_turismo", partido: "PR", estado: "condenado", firme: true, anio: 2021, detalle: "Aceptó año y medio de prisión, 3.000 euros de multa y 7 años de inhabilitación." }] },
+
+    { id: "begona_gomez", nombre: "Begoña Gómez", cargo: "Esposa del presidente del Gobierno (no es cargo público)", ccaa: "Madrid", partidoActual: "NINGUNO",
+      historial: [],
+      casos: [{ caso: "begona", partido: "NINGUNO", estado: "juicio", firme: null, anio: 2026, detalle: "Procesada en 2026; en septiembre se acordó juzgarla ante un jurado por tráfico de influencias y malversación. Niega los hechos." }] },
+
+    { id: "cristina_alvarez", nombre: "Cristina Álvarez", cargo: "Asistente de Begoña Gómez en La Moncloa (personal eventual)", ccaa: "Madrid", partidoActual: "NINGUNO",
+      historial: [],
+      casos: [{ caso: "begona", partido: "NINGUNO", estado: "juicio", firme: null, anio: 2026, detalle: "Juzgada por malversación por, presuntamente, dedicar su puesto público a asuntos privados de Gómez; su defensa sostiene que se limitó a sus funciones." }] }
   ]
 };

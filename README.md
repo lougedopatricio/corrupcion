@@ -62,9 +62,9 @@ Todo está en `data/datos.js`.
 - `firme`: `true`, `false` o `null` si no aplica o no consta.
 - Para un partido nuevo, añádelo en `partidos` con su color.
 
-## Cobertura actual (corte: 8-nov-2026)
+## Cobertura actual (corte: 19-nov-2026)
 
-**109 personas y 78 casos**, desde el caso Banca Catalana (1984) hasta las causas abiertas en 2026,
+**134 personas y 97 casos**, desde el caso Banca Catalana (1984) hasta las causas abiertas en 2026,
 repartidos entre más de 20 partidos estatales, autonómicos y locales, actuales y desaparecidos:
 
 | Ámbito | Partidos incluidos |
@@ -75,14 +75,18 @@ repartidos entre más de 20 partidos estatales, autonómicos y locales, actuales
 | Comunitat Valenciana | Compromís, Ens Uneix |
 | Andalucía | GIL, Partido Andalucista, Partido Socialista de Andalucía |
 | Canarias | Coalición Canaria, Independientes de Lanzarote |
-| Otros | Unió Mallorquina, Partido Aragonés, UPCA (Cantabria), Coalición por Melilla, Democracia Ourensana |
+| Otros | Unió Mallorquina, Partido Aragonés, UPCA (Cantabria), Partido Riojano, Coalición por Melilla, Democracia Ourensana |
 
 Además de los grandes casos (Filesa, Roldán, Gürtel, ERE, Púnica, Palau, Pujol, Koldo…) se incluyen, entre
 otros: Brugal, Emarsa, Azud, Alquería, financiación del PP valenciano, Gürtel Boadilla y visita del Papa,
 Auditorio y Novo Carthago (Murcia), Faffe, Invercaria, Mercasevilla, Astapa, Juan Guerra, las camisetas de
 Gil, caso asesores de Jerez, compra de votos en Melilla, Pallerols, Mercurio, 3%, Sitges, La Muela,
 Hormaechea, Unión (Lanzarote), Eólico (Canarias), Urralburu, dietas de Caja Navarra, Pokémon, Over, túnel de
-Sóller, Perla Negra, trama eólica de Castilla y León, viajes de Monago, Dos Hermanas, Plus Ultra y Auria TV.
+Sóller, Perla Negra, trama eólica de Castilla y León, viajes de Monago, Dos Hermanas, Plus Ultra, Auria TV,
+fondos reservados, Nazarí y Serrallo (Granada), Tele7 (Gandía), sobresueldos de Linares, Villa (SOMA-UGT), las
+ramas de Brugal en Orihuela, Vega Baja y Calp, Clotilde (Lloret), Innova (Reus), Son Espases, Maquillaje y
+Voltor (Unió Mallorquina), Ciempozuelos, las piezas de la Púnica de Cofely y de Murcia, Logroño Turismo y el
+caso Begoña Gómez.
 
 **Partidos sin casos judiciales relevantes encontrados.** En la búsqueda no aparecieron condenas ni
 imputaciones de relevancia por corrupción de cargos de Ciudadanos, EH Bildu, BNG o Más Madrid, ni de Vox
@@ -92,6 +96,9 @@ anteriores a su entrada en el partido, y figura así en los datos.
 **Militancia no confirmada.** Algunos altos cargos designados (por ejemplo, Rafael Delgado en Castilla y León
 o Celso Perdomo en Canarias) figuran como "Sin partido / no consta" porque no se ha podido confirmar su
 afiliación, aunque se indica el Gobierno en el que servían.
+
+**Años de inicio.** El año que se muestra como inicio de algunos casos antiguos es aproximado (el de la
+apertura de la investigación o el de su conocimiento público).
 
 No es exhaustiva: hay cientos de causas municipales que se pueden ir incorporando.
 
