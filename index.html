@@ -1,34 +1,35 @@
 <!doctype html>
-<html lang="es" data-theme="expediente">
+<html lang="es" data-theme="hemeroteca">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Red de Corrupción Política</title>
-  <meta name="description" content="Mapa interactivo de casos de corrupción política en España: políticos, partidos, comunidades y estado judicial de cada caso, con enlaces a las fuentes.">
+  <title>Quién es quién en la corrupción</title>
+  <meta name="description" content="Un mapa para entender la corrupción política en España: quién está implicado, en qué partido militaba, en qué punto está cada caso y dónde leer más.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;900&family=Source+Serif+4:wght@400;600&family=Special+Elite&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Special+Elite&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
   <header class="cabecera">
     <div class="marca">
       <button class="btn-icono solo-movil" id="abrir-filtros" aria-label="Abrir filtros">☰</button>
-      <div>
-        <h1>Red de Corrupción Política <span class="pais">· España</span></h1>
-        <p class="subtitulo">Políticos, casos, partidos y estado judicial · <span id="actualizado"></span></p>
+      <div class="marca-texto">
+        <p class="antetitulo">Un mapa de la corrupción política en España</p>
+        <h1>Quién es quién en la corrupción</h1>
       </div>
     </div>
     <div class="cabecera-acciones">
+      <button class="btn-guia" id="abrir-portada" title="Volver a la portada">Portada</button>
       <div class="vistas" role="tablist" aria-label="Vista">
-        <button role="tab" class="vista activa" data-vista="red" aria-selected="true">Red</button>
-        <button role="tab" class="vista" data-vista="listado" aria-selected="false">Listado</button>
+        <button role="tab" class="vista activa" data-vista="red" aria-selected="true">Mapa</button>
+        <button role="tab" class="vista" data-vista="listado" aria-selected="false">Lista</button>
       </div>
       <label class="selector-tema">
         <span>Estilo</span>
-        <select id="tema" aria-label="Estilo visual">
+        <select id="tema" class="sel-tema" aria-label="Estilo visual">
+          <option value="hemeroteca">Periódico</option>
           <option value="expediente">Expediente</option>
-          <option value="hemeroteca">Hemeroteca</option>
           <option value="radar">Radar</option>
         </select>
       </label>
@@ -39,39 +40,29 @@
     <!-- ====================== FILTROS ====================== -->
     <aside class="filtros" id="filtros" aria-label="Filtros">
       <div class="filtros-cabecera solo-movil">
-        <strong>Filtros</strong>
+        <strong>Filtrar el mapa</strong>
         <button class="btn-icono" id="cerrar-filtros" aria-label="Cerrar filtros">✕</button>
       </div>
 
       <div class="grupo">
-        <label for="buscar" class="titulo-grupo">Buscar</label>
-        <input id="buscar" type="search" placeholder="Nombre, cargo o caso…" autocomplete="off">
+        <label for="buscar" class="titulo-grupo">Buscar a alguien</label>
+        <input id="buscar" type="search" placeholder="Un nombre, un cargo o un caso" autocomplete="off">
       </div>
 
       <div class="grupo">
-        <div class="titulo-grupo">Agrupar en nubes por</div>
-        <div class="segmentado" id="agrupar">
-          <button data-valor="caso" class="activo" title="Partido en el que militaba cuando ocurrieron la mayoría de sus casos">Partido del caso</button>
-          <button data-valor="actual" title="Partido actual o último conocido">Partido actual</button>
-        </div>
+        <div class="titulo-grupo">Quién aparece</div>
+        <div class="checks" id="f-tipos"></div>
       </div>
 
       <div class="grupo">
-        <div class="titulo-grupo">Color de los nodos</div>
-        <div class="segmentado" id="colorear">
-          <button data-valor="partido" class="activo">Partido</button>
-          <button data-valor="estado">Estado judicial</button>
-        </div>
-      </div>
-
-      <div class="grupo">
-        <div class="titulo-grupo fila">Partido <span class="nota">(en el momento del caso)</span>
+        <div class="titulo-grupo fila">Partido
           <button class="enlace-mini" data-todos="partidos">todos / ninguno</button></div>
+        <p class="nota-filtro">El de cuando ocurrieron los hechos. Para quien no milita, el partido con el que se le relaciona.</p>
         <div class="chips" id="f-partidos"></div>
       </div>
 
       <div class="grupo">
-        <div class="titulo-grupo fila">Estado del caso
+        <div class="titulo-grupo fila">En qué punto está
           <button class="enlace-mini" data-todos="estados">todos / ninguno</button></div>
         <div class="checks" id="f-estados"></div>
       </div>
@@ -79,17 +70,17 @@
       <div class="grupo">
         <label for="f-ccaa" class="titulo-grupo">Comunidad autónoma</label>
         <select id="f-ccaa">
-          <option value="">Todas</option>
+          <option value="">Toda España</option>
         </select>
       </div>
 
       <div class="grupo">
-        <label for="f-min" class="titulo-grupo">Número mínimo de casos: <output id="f-min-valor">1</output></label>
+        <label for="f-min" class="titulo-grupo">Solo quien tiene al menos <output id="f-min-valor">1</output> caso(s)</label>
         <input id="f-min" type="range" min="1" max="3" value="1" step="1">
       </div>
 
       <div class="grupo">
-        <div class="titulo-grupo">Año de inicio del caso: <output id="f-anios-valor"></output></div>
+        <div class="titulo-grupo">Casos que empezaron entre <output id="f-anios-valor"></output></div>
         <div class="doble-rango">
           <input id="f-desde" type="range" aria-label="Desde">
           <input id="f-hasta" type="range" aria-label="Hasta">
@@ -97,25 +88,49 @@
       </div>
 
       <div class="grupo">
-        <label class="check"><input type="checkbox" id="f-cambio"> Solo quien cambió de partido</label>
-        <label class="check"><input type="checkbox" id="f-enlaces" checked> Mostrar conexiones por caso compartido</label>
+        <div class="titulo-grupo">Agrupar en nubes por</div>
+        <div class="segmentado" id="agrupar">
+          <button data-valor="caso" class="activo" title="El partido en el que militaba cuando ocurrieron la mayoría de sus casos">Partido del caso</button>
+          <button data-valor="actual" title="El partido en el que está hoy, o el último conocido">Partido de hoy</button>
+        </div>
       </div>
 
-      <button class="btn" id="reset">Restablecer filtros</button>
+      <div class="grupo">
+        <div class="titulo-grupo">Pintar a cada persona según</div>
+        <div class="segmentado" id="colorear">
+          <button data-valor="partido" class="activo">Su partido</button>
+          <button data-valor="estado">Cómo va su caso</button>
+        </div>
+      </div>
+
+      <div class="grupo">
+        <label class="check"><input type="checkbox" id="f-cambio"> Solo quien cambió de partido</label>
+        <label class="check"><input type="checkbox" id="f-enlaces" checked> Unir con líneas a quien comparte caso</label>
+      </div>
+
+      <button class="btn" id="reset">Volver a verlo todo</button>
+
+      <div class="grupo solo-movil-bloque">
+        <label for="tema-movil" class="titulo-grupo">Estilo de la página</label>
+        <select id="tema-movil" class="sel-tema">
+          <option value="hemeroteca">Periódico</option>
+          <option value="expediente">Expediente</option>
+          <option value="radar">Radar</option>
+        </select>
+      </div>
 
       <div class="aviso">
-        <strong>Presunción de inocencia.</strong> Estar investigado o pendiente de juicio no implica culpabilidad.
-        Los datos proceden de prensa, notas del CGPJ y enciclopedias, con fecha de corte indicada. Si ves un error,
-        consulta las fuentes enlazadas en cada caso.
+        <strong>Antes de sacar conclusiones.</strong> Que alguien esté investigado o a la espera de juicio no significa que sea culpable.
+        Cada ficha dice en qué punto está su caso y enlaza a las noticias y sentencias de donde sale la información.
       </div>
     </aside>
 
     <!-- ====================== LIENZO ====================== -->
     <main class="principal">
-      <div class="resumen" id="resumen" aria-live="polite"></div>
+      <p class="resumen" id="resumen" aria-live="polite"></p>
 
       <section class="vista-red" id="vista-red">
-        <svg id="grafo" role="img" aria-label="Red de políticos agrupados por partido"></svg>
+        <svg id="grafo" role="img" aria-label="Mapa de personas agrupadas por partido"></svg>
         <div class="leyenda" id="leyenda"></div>
         <div class="controles-zoom">
           <button class="btn-icono" id="zoom-mas" aria-label="Acercar">+</button>
@@ -123,21 +138,21 @@
           <button class="btn-icono" id="zoom-ajustar" aria-label="Encajar">⤢</button>
         </div>
         <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
-        <p class="ayuda">Haz clic en un político para ver sus casos y fuentes · arrastra para mover · rueda para zoom</p>
+        <p class="ayuda">Pulsa sobre cualquier persona para ver su historia · arrastra para moverte · usa la rueda para acercarte</p>
       </section>
 
       <section class="vista-listado" id="vista-listado" hidden>
         <table class="tabla">
           <thead>
-            <tr><th>Político</th><th>Partido actual</th><th>Comunidad</th><th>Casos</th><th>Situación</th></tr>
+            <tr><th>Persona</th><th>Partido</th><th>Comunidad</th><th>Casos</th><th>Cómo va</th></tr>
           </thead>
           <tbody id="tabla-cuerpo"></tbody>
         </table>
       </section>
     </main>
 
-    <!-- ====================== PANEL DETALLE ====================== -->
-    <aside class="panel" id="panel" aria-label="Detalle" hidden>
+    <!-- ====================== PANEL ====================== -->
+    <aside class="panel" id="panel" aria-label="Portada y fichas">
       <button class="btn-icono cerrar-panel" id="cerrar-panel" aria-label="Cerrar">✕</button>
       <div id="panel-contenido"></div>
     </aside>

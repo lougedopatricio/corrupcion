@@ -25,13 +25,13 @@ Se puede publicar tal cual en GitHub Pages (Settings → Pages → rama y carpet
 |---|---|
 | Nubes por partido | Agrupa por **partido del caso** (en el que militaba cuando ocurrieron la mayoría de sus casos) o por **partido actual** |
 | Cambios de partido | Anillo discontinuo en el nodo, trayectoria de partidos en la ficha y partido concreto de cada caso (p. ej. Ábalos: PSOE → Grupo Mixto; Blasco: PSOE → PP) |
-| Filtros | Partido (en el momento del caso), estado judicial, comunidad autónoma, número mínimo de casos, año de inicio, búsqueda libre y "solo quien cambió de partido" |
+| Filtros | Tipo de persona (político, alto cargo, asesor, empresario, familiar, policía), partido (en el momento del caso, o el vinculado), estado judicial, comunidad autónoma, número mínimo de casos, año de inicio, búsqueda libre y "solo quien cambió de partido" |
 | Estados | En investigación · Pendiente/en juicio · Condenado (firme o no firme) · Absuelto · Archivado/sobreseído · Anulado/extinguido |
-| Ficha del político | Casos ordenados por fecha, detalle personal, descripción del caso, tribunal, fuentes y botón para ver a todos los implicados |
+| Ficha de la persona | Iniciales con el color de su partido, un resumen en una frase ("Aparece en 2 casos: 2 condenas, todas firmes"), su papel en cada caso, descripción del caso, tribunal, fuentes y botón para ver a todos los implicados |
 | Ficha del caso | Implicados con su partido en el momento y su estado judicial |
 | Fuentes | Noticias, informes y notas del CGPJ enlazadas por caso, más accesos a enciclopedia, hemeroteca, CENDOJ y notas del CGPJ |
 | Vistas | Red (grafo de fuerzas con zoom y arrastre) y Listado (tabla) |
-| Estilos | Tres temas intercambiables desde la cabecera: **Expediente**, **Hemeroteca** y **Radar** |
+| Estilos | Tres temas intercambiables: **Periódico** (por defecto), **Expediente** y **Radar** |
 
 ## Estructura
 
@@ -53,7 +53,7 @@ Todo está en `data/datos.js`.
   fuentes: [{ titulo: "…", medio: "El País", url: "https://…", tipo: "noticia" }] } // tipo: noticia | informe | sentencia
 
 // Un político
-{ id: "fulano", nombre: "Fulano de Tal", cargo: "Exalcalde de …", ccaa: "Madrid", partidoActual: "PP",
+{ id: "fulano", nombre: "Fulano de Tal", tipo: "politico", cargo: "Exalcalde de …", ccaa: "Madrid", partidoActual: "PP",
   historial: [{ partido: "PSOE", desde: 1990, hasta: 2003 }, { partido: "PP", desde: 2003 }],
   casos: [{ caso: "mi_caso", partido: "PP", estado: "juicio", firme: null, anio: 2026, detalle: "…" }] }
 ```
@@ -62,31 +62,36 @@ Todo está en `data/datos.js`.
 - `firme`: `true`, `false` o `null` si no aplica o no consta.
 - Para un partido nuevo, añádelo en `partidos` con su color.
 
-## Cobertura actual (corte: 19-nov-2026)
+## Cobertura actual (corte: 29-dic-2026)
 
-**134 personas y 97 casos**, desde el caso Banca Catalana (1984) hasta las causas abiertas en 2026,
-repartidos entre más de 20 partidos estatales, autonómicos y locales, actuales y desaparecidos:
+**165 personas y 97 casos**, desde Banca Catalana (1984) hasta las sentencias de diciembre de 2026
+(Kitchen, Pujol, Lezo y trama eólica). Además de los cargos públicos, el mapa incluye a la gente sin la que no se
+entienden muchos casos, cada una con su forma en el mapa:
 
-| Ámbito | Partidos incluidos |
+| Tipo | Ejemplos |
 |---|---|
-| Estatales | PP, PSOE/PSC, IU, Podemos, Vox (como trayectoria) |
-| Cataluña | CDC/CiU, Unió Democràtica, Junts, ERC |
-| País Vasco y Navarra | PNV, UPN |
-| Comunitat Valenciana | Compromís, Ens Uneix |
-| Andalucía | GIL, Partido Andalucista, Partido Socialista de Andalucía |
-| Canarias | Coalición Canaria, Independientes de Lanzarote |
-| Otros | Unió Mallorquina, Partido Aragonés, UPCA (Cantabria), Partido Riojano, Coalición por Melilla, Democracia Ourensana |
+| Cargo electo o dirigente (círculo) | Ábalos, Zaplana, Pujol, Camps, Chaves |
+| Alto cargo designado (rombo) | Isabel Pardo de Vera (ADIF), Belén Gualda (SEPI), Juan Antonio Roca, Miguel Blesa |
+| Asesor o personal de confianza (triángulo) | Koldo García, Cristina Álvarez |
+| Empresario o comisionista (cuadrado) | Francisco Correa, Víctor de Aldama, David Marjaliza, Enrique Ortiz, Fèlix Millet |
+| Familiar (estrella) | Jordi Pujol Ferrusola, José María Corbín, David Sánchez, Begoña Gómez |
+| Policía o funcionario (aspa) | José Manuel Villarejo, Eugenio Pino |
 
-Además de los grandes casos (Filesa, Roldán, Gürtel, ERE, Púnica, Palau, Pujol, Koldo…) se incluyen, entre
-otros: Brugal, Emarsa, Azud, Alquería, financiación del PP valenciano, Gürtel Boadilla y visita del Papa,
-Auditorio y Novo Carthago (Murcia), Faffe, Invercaria, Mercasevilla, Astapa, Juan Guerra, las camisetas de
-Gil, caso asesores de Jerez, compra de votos en Melilla, Pallerols, Mercurio, 3%, Sitges, La Muela,
-Hormaechea, Unión (Lanzarote), Eólico (Canarias), Urralburu, dietas de Caja Navarra, Pokémon, Over, túnel de
-Sóller, Perla Negra, trama eólica de Castilla y León, viajes de Monago, Dos Hermanas, Plus Ultra, Auria TV,
-fondos reservados, Nazarí y Serrallo (Granada), Tele7 (Gandía), sobresueldos de Linares, Villa (SOMA-UGT), las
-ramas de Brugal en Orihuela, Vega Baja y Calp, Clotilde (Lloret), Innova (Reus), Son Espases, Maquillaje y
-Voltor (Unió Mallorquina), Ciempozuelos, las piezas de la Púnica de Cofely y de Murcia, Logroño Turismo y el
-caso Begoña Gómez.
+Quien no milita en ningún partido lleva el campo `vinculo` con el partido con el que se le relaciona, y aparece
+en su nube (por ejemplo, Correa en la del PP o Aldama en la del PSOE).
+
+Partidos: PP, PSOE/PSC, IU, Podemos, Vox (como trayectoria), CDC/CiU, Unió Democràtica, Junts, ERC, PNV, UPN,
+Compromís, Ens Uneix, GIL, Partido Andalucista, Partido Socialista de Andalucía, Coalición Canaria,
+Independientes de Lanzarote, Unió Mallorquina, Partido Aragonés, UPCA, Partido Riojano, Coalición por Melilla y
+Democracia Ourensana.
+
+## La portada
+
+El panel derecho abre con una portada escrita para leerse: una introducción, **historias para empezar** (la caída
+de Ábalos, Gürtel, las cloacas de Interior, el clan Pujol, Marbella, quienes cambiaron de partido y los absueltos),
+**lo último** con las novedades judiciales fechadas, una guía de **cómo leer el mapa**, un **glosario** con las
+palabras que conviene saber (investigado, firme, prescrito, conformidad…) y un enlace para avisar de errores.
+Todo eso vive en `data/datos.js` (`novedades`, `historias`, `glosario`), así que se actualiza sin tocar el código.
 
 **Partidos sin casos judiciales relevantes encontrados.** En la búsqueda no aparecieron condenas ni
 imputaciones de relevancia por corrupción de cargos de Ciudadanos, EH Bildu, BNG o Más Madrid, ni de Vox
@@ -123,8 +128,8 @@ No es exhaustiva: hay cientos de causas municipales que se pueden ir incorporand
 
 Las tres primeras ya están implementadas y se cambian desde el selector **Estilo**:
 
-- **Expediente** (por defecto): oscuro y sobrio, tipografía de máquina de escribir y acento rojo, como un sumario judicial. Transmite seriedad e investigación.
-- **Hemeroteca**: papel crema, tipografías serif de periódico (Playfair Display y Source Serif), doble filete bajo la cabecera y trama de puntos. Encaja con la idea de archivo de prensa.
+- **Expediente**: oscuro y sobrio, tipografía de máquina de escribir y acento rojo, como un sumario judicial. Transmite seriedad e investigación.
+- **Periódico** (por defecto, antes "Hemeroteca"): papel crema, tipografías serif de periódico (Playfair Display y Source Serif), doble filete bajo la cabecera, trama de puntos, subrayado de rotulador y notas a mano. Encaja con la idea de archivo de prensa.
 - **Radar**: fondo azul noche, nodos con brillo y acento turquesa, estilo sala de control de datos. Pensado para presentarlo en pantallas grandes o redes sociales.
 
 Otras direcciones posibles:
