@@ -64,7 +64,7 @@ Todo está en `data/datos.js`.
 
 ## Cobertura actual (corte: 29-dic-2026)
 
-**165 personas y 97 casos**, desde Banca Catalana (1984) hasta las sentencias de diciembre de 2026
+**186 personas y 112 casos**, desde Banca Catalana (1984) hasta las sentencias de diciembre de 2026
 (Kitchen, Pujol, Lezo y trama eólica). Además de los cargos públicos, el mapa incluye a la gente sin la que no se
 entienden muchos casos, cada una con su forma en el mapa:
 
@@ -83,12 +83,12 @@ en su nube (por ejemplo, Correa en la del PP o Aldama en la del PSOE).
 Partidos: PP, PSOE/PSC, IU, Podemos, Vox (como trayectoria), CDC/CiU, Unió Democràtica, Junts, ERC, PNV, UPN,
 Compromís, Ens Uneix, GIL, Partido Andalucista, Partido Socialista de Andalucía, Coalición Canaria,
 Independientes de Lanzarote, Unió Mallorquina, Partido Aragonés, UPCA, Partido Riojano, Coalición por Melilla y
-Democracia Ourensana.
+Democracia Ourensana, Ahora Madrid y Partido de Almería.
 
 ## La portada
 
 El panel derecho abre con una portada escrita para leerse: una introducción, **historias para empezar** (la caída
-de Ábalos, Gürtel, las cloacas de Interior, el clan Pujol, Marbella, quienes cambiaron de partido y los absueltos),
+de Ábalos, Gürtel, las cloacas de Interior, el clan Pujol, Marbella, la corrupción en los ayuntamientos pequeños, quienes cambiaron de partido y los absueltos),
 **lo último** con las novedades judiciales fechadas, una guía de **cómo leer el mapa**, un **glosario** con las
 palabras que conviene saber (investigado, firme, prescrito, conformidad…) y un enlace para avisar de errores.
 Todo eso vive en `data/datos.js` (`novedades`, `historias`, `glosario`), así que se actualiza sin tocar el código.

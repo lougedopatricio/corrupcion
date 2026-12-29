@@ -31,7 +31,9 @@ window.DATOS = {
     { fecha: "2026-12-03", texto: "La justicia europea inadmite la consulta sobre los ERE; las nuevas sentencias llegarán en 2027.", caso: "ere" },
     { fecha: "2026-11-30", texto: "Caso Pujol: 16 años para Jordi Pujol Ferrusola; cinco de sus hermanos, absueltos.", persona: "pujol_ferrusola" },
     { fecha: "2026-11-05", texto: "Nueva pieza secreta del caso Koldo sobre contratos de ADIF, con seis detenidos.", caso: "koldo_obra" },
-    { fecha: "2026-10-14", texto: "El Supremo rechaza anular la condena de Ábalos y Koldo García, que ya es firme.", persona: "abalos" }
+    { fecha: "2026-10-14", texto: "El Supremo rechaza anular la condena de Ábalos y Koldo García, que ya es firme.", persona: "abalos" },
+    { fecha: "2026-12-21", texto: "El Gobierno en funciones indulta parcialmente al exalcalde pedáneo de Bembrive (Vigo).", persona: "marcos_castro" },
+    { fecha: "2026-11-17", texto: "Caso Efial: la Audiencia Nacional condena a tres exalcaldes de Convergència.", persona: "andreu_marti" }
   ],
 
   historias: [
@@ -40,6 +42,7 @@ window.DATOS = {
     { id: "kitchen", titulo: "Las cloacas de Interior", texto: "Para tapar Gürtel, la cúpula de Interior espió a Bárcenas con fondos reservados. En diciembre de 2026 llegaron las condenas.", personas: ["fernandez_diaz","fco_martinez","villarejo","eugenio_pino","barcenas"] },
     { id: "pujol", titulo: "El clan Pujol", texto: "Treinta años de poder en Cataluña y una fortuna oculta en Andorra. El padre quedó fuera del juicio; el primogénito, condenado.", personas: ["jordi_pujol","oriol_pujol","pujol_ferrusola","josep_pujol","girones","marta_ferrusola","delso","osacar","millet","montull"] },
     { id: "marbella", titulo: "Marbella, del GIL a Malaya", texto: "Jesús Gil llegó a la alcaldía en 1991. Quince años después, el Ayuntamiento fue disuelto por la mayor trama urbanística del país.", personas: ["jesus_gil","julian_munoz","yague","garcia_marcos","roca"] },
+    { id: "pueblos", titulo: "No todo pasa en Madrid", texto: "La corrupción también vive en los ayuntamientos pequeños: una fiesta de la sidra, unos chiringuitos de playa, unas piedras de granito o una urbanización en la Costa del Sol.", personas: ["marcos_castro","maceiras","jesus_veiga","masague","andreu_marti","baltasar_santos","juan_sanchez_casares","bernat_coll","pepe_velez","antonio_maestre","borbolla_cazalla","enciso","jm_mendez","hidalgo","pinilla"] },
     { id: "cambios", titulo: "Cambiaron de partido", texto: "Políticos que empezaron en unas siglas y acabaron en otras, o sin ninguna. El anillo discontinuo los delata en el mapa.", filtro: "cambio" },
     { id: "absueltos", titulo: "Absueltos tras años en el banquillo", texto: "No todo acaba en condena. Estas personas fueron juzgadas y salieron absueltas, a veces después de más de una década.", filtro: "absuelto" }
   ],
@@ -91,6 +94,8 @@ window.DATOS = {
     COMPROMIS: { nombre: "Compromís", color: "#E65100" },
     VOX: { nombre: "Vox", color: "#63BE21" },
     PR: { nombre: "Partido Riojano", color: "#F06292" },
+    AHORAMADRID: { nombre: "Ahora Madrid", color: "#8E24AA" },
+    PAL: { nombre: "Partido de Almería", color: "#00796B" },
     MIXTO: { nombre: "Grupo Mixto / no adscrito", color: "#8A8F98" },
     NINGUNO: { nombre: "Sin partido / no consta", color: "#5F646C" }
   },
@@ -233,7 +238,8 @@ window.DATOS = {
       wiki: "Caso Imelsa",
       fuentes: [
         { titulo: "Alfonso Rus, condenado a cinco años de cárcel por los 'zombies' en Imelsa", medio: "Valencia Plaza", url: "https://valenciaplaza.com/alfonso-rus-condenado-cinco-anos-carcel-zombies-imelsa", tipo: "noticia" },
-        { titulo: "Alfonso Rus, condenado a cinco años de prisión por contratar trabajadores 'zombies'", medio: "elDiario.es", url: "https://www.eldiario.es/comunitat-valenciana/alfonso-rus-condenado-cinco-anos-prision-contratar-trabajadores-zombies-fondos-publicos_1_10694397.html", tipo: "noticia" }
+        { titulo: "Alfonso Rus, condenado a cinco años de prisión por contratar trabajadores 'zombies'", medio: "elDiario.es", url: "https://www.eldiario.es/comunitat-valenciana/alfonso-rus-condenado-cinco-anos-prision-contratar-trabajadores-zombies-fondos-publicos_1_10694397.html", tipo: "noticia" },
+        { titulo: "La Audiencia de Valencia condena a 19 de los 25 acusados por las contrataciones de Imelsa y Ciegsa", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valencia-condena-a-19-de-los-25-acusados-por-las-irregularidades-en-las-contrataciones-de-personal-en-las-empresas-publicas-Imelsa-y-Ciegsa", tipo: "sentencia" }
       ]
     },
     {
@@ -1002,11 +1008,12 @@ window.DATOS = {
       inicio: 2012,
       ccaa: ["Galicia"],
       tribunal: "Juzgado de Lugo y Audiencia Provincial (varias piezas)",
-      descripcion: "Macrocausa por presuntos sobornos de empresas a cargos públicos de ayuntamientos gallegos de varios partidos. La pieza original se cerró en 2024 con condenas inferiores a 3 años por acuerdo con la Fiscalía; la pieza que afectaba al exalcalde de Ourense Francisco Rodríguez se archivó.",
+      descripcion: "Macrocausa por presuntos sobornos de empresas a cargos públicos de ayuntamientos gallegos de varios partidos. La pieza original se cerró en 2024 con condenas inferiores a 3 años por acuerdo con la Fiscalía; la pieza que afectaba al exalcalde de Ourense Francisco Rodríguez se archivó. En la primera pieza, el Supremo condenó al expresidente de la Confederación Hidrográfica Miño-Sil a 4 años y medio por cohecho.",
       wiki: "Operación Pokémon",
       fuentes: [
         { titulo: "Archivada la pieza de la 'Pokémon' contra el candidato del PSOE a la Alcaldía de Ourense", medio: "elDiario.es", url: "https://www.eldiario.es/galicia/archivada-pieza-pokemon-candidato-psoe-alcaldia-ourense_1_10111044.html", tipo: "noticia" },
-        { titulo: "La pieza original de la Operación Pokémon se cierra con penas inferiores a tres años", medio: "El Debate", url: "https://www.eldebate.com/espana/galicia/20240624/pieza-original-operacion-pokemon-cierra-penas-inferiores-tres-anos-11-acusados_207858.html", tipo: "noticia" }
+        { titulo: "La pieza original de la Operación Pokémon se cierra con penas inferiores a tres años", medio: "El Debate", url: "https://www.eldebate.com/espana/galicia/20240624/pieza-original-operacion-pokemon-cierra-penas-inferiores-tres-anos-11-acusados_207858.html", tipo: "noticia" },
+        { titulo: "El Tribunal Supremo condena a un expresidente de la Confederación Hidrográfica Miño-Sil por cohecho y prevaricación", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-un-expresidente-de-la-Confederacion-Hidrografica-Mino-Sil-por-cohecho-y-prevaricacion", tipo: "sentencia" }
       ]
     },
     {
@@ -1366,6 +1373,201 @@ window.DATOS = {
         { titulo: "Peinado envía a juicio a Begoña Gómez por malversación y tráfico de influencias", medio: "Ara", url: "https://es.ara.cat/politica/peinado-envia-juicio-begona-gomez-malversacion-trafico-influencias_1_5856301.amp.html", tipo: "noticia" },
         { titulo: "El juicio a Begoña Gómez, previsto para octubre de 2027", medio: "Artículo 14", url: "https://www.articulo14.es/politica/begona-gomez-octubre-2027-20260717.html", tipo: "noticia" }
       ]
+    },
+    {
+      id: "papeles_barcenas",
+      nombre: "Papeles de Bárcenas: obras de Génova con dinero negro",
+      inicio: 2013,
+      ccaa: ["Madrid","Nacional"],
+      tribunal: "Audiencia Nacional (2021) / Tribunal Supremo (2024)",
+      descripcion: "Pieza de los papeles de Bárcenas sobre la reforma de la sede del PP en la calle Génova, pagada en parte con dinero de la caja B del partido sin declararlo a Hacienda. El Supremo confirmó en 2024 el delito fiscal, rebajó la pena de Bárcenas a 8 meses por las dilaciones y mantuvo al PP como responsable civil subsidiario.",
+      wiki: "Papeles de Bárcenas",
+      fuentes: [
+        { titulo: "El Tribunal Supremo confirma el delito de defraudación tributaria en el caso Papeles de Bárcenas y reduce las penas", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-el-delito-de-defraudacion-tributaria-en-el-caso--Papeles-de-Barcenas--y-reduce-las-penas-al-apreciar-dilaciones-indebidas", tipo: "sentencia" },
+        { titulo: "Génova 13, la zona cero de la Gürtel: el Supremo recuerda que la caja B era del PP", medio: "elDiario.es", url: "https://www.eldiario.es/politica/genova-13-zona-cero-gurtel-supremo-recuerda-caja-b-pp-no-luis-barcenas_1_11823721.html", tipo: "noticia" },
+        { titulo: "La Audiencia Nacional condena a Luis Bárcenas y al PP por la reforma de su sede con dinero negro", medio: "elDiario.es", url: "https://www.eldiario.es/politica/audiencia-nacional-condena-luis-barcenas-pp-reforma-sede-genova-dinero-negro_1_8439000.amp.html", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "open_tenis",
+      nombre: "Caso Open de Tenis (Madrid)",
+      inicio: 2017,
+      ccaa: ["Madrid"],
+      tribunal: "Audiencia Provincial de Madrid (2022, confirmada en 2023)",
+      descripcion: "Querella del PP contra dos concejales del Gobierno de Manuela Carmena por la gestión del contrato del Mutua Madrid Open. La Audiencia los absolvió de prevaricación y malversación y condenó al PP a pagar las costas por su «mala fe y temeridad». Un ejemplo de acusación que no prosperó.",
+      wiki: "Ahora Madrid",
+      fuentes: [
+        { titulo: "La Audiencia Provincial absuelve a dos exconcejales del Ayuntamiento de Madrid por el caso Open de Tenis", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Madrid/Noticias-Judiciales-TSJ-Madrid/La-Audiencia-Provincial-absuelve-a-dos-exconcejales-del-Ayuntamiento-de-Madrid-por-el--caso-Open-de-Tenis-de-Madrid-", tipo: "sentencia" },
+        { titulo: "El PP asume la condena por acusación temeraria contra los concejales de Carmena", medio: "elDiario.es", url: "https://www.eldiario.es/madrid/pp-asume-condena-acusacion-temeraria-concejales-carmena-open-tenis_1_9896380.html", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "ere_surcolor",
+      nombre: "ERE: ayudas a Surcolor",
+      inicio: 2011,
+      ccaa: ["Andalucía"],
+      tribunal: "Audiencia de Sevilla (enero de 2025)",
+      descripcion: "Pieza separada de los ERE sobre 2,3 millones en ayudas de la Junta a las empresas Surcolor y Surcolor Óptica. Dos exaltos cargos fueron condenados a 3 años y medio y 3 años; el exconsejero Antonio Fernández y otros dos fueron absueltos porque ya habían sido juzgados por los mismos hechos.",
+      wiki: "Caso ERE de Andalucía",
+      fuentes: [
+        { titulo: "La Audiencia de Sevilla condena a dos exaltos cargos de la Junta en la pieza de las ayudas a Surcolor", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-impone-condenas-de-tres-anos-y-medio-y-tres-anos-de-carcel-a-dos-exaltos-cargos-de-la-Junta-de-Andalucia-en-una-pieza-separada-del-caso-ERE-por-las-ayudas-a-Surcolor", tipo: "sentencia" },
+        { titulo: "Absueltos Fernández, Barberá y Márquez de la pieza ERE de Surcolor", medio: "Última Hora / EP", url: "https://www.ultimahora.es/noticias/comunidades/2025/01/09/2302697/absueltos-fernandez-barbera-marquez-pieza-ere-surcolor-condenados-rivas-daniel-rivera.html", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "ere_los_palacios",
+      nombre: "ERE: centro ecuestre de Los Palacios",
+      inicio: 2011,
+      ccaa: ["Andalucía"],
+      tribunal: "Audiencia de Sevilla (julio de 2024)",
+      descripcion: "Pieza de los ERE sobre 750.000 euros de la Junta para un centro ecuestre en Los Palacios y Villafranca (Sevilla). El exalcalde socialista Antonio Maestre fue condenado a 14 meses de prisión; su predecesor, Emilio Amuedo, quedó absuelto porque los delitos habían prescrito.",
+      wiki: "Caso ERE de Andalucía",
+      fuentes: [
+        { titulo: "La Audiencia de Sevilla condena a catorce meses de cárcel a un exalcalde de Los Palacios", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-condena-a-catorce-meses-de-carcel-a-un-exalcalde-de-Los-Palacios-en-una-pieza-separada-del-caso-ERE-por-las-ayudas-de-la-Junta-para-la-construccion-de-un-centro-ecuestre", tipo: "sentencia" },
+        { titulo: "Antonio Maestre, exalcalde de Los Palacios, condenado por los ERE", medio: "The Objective", url: "https://theobjective.com/espana/tribunales/2024-07-17/antonio-maestre-palacios-condenado-ere/", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "ere_corcho",
+      nombre: "ERE: ayudas al corcho de la Sierra Norte",
+      inicio: 2011,
+      ccaa: ["Andalucía"],
+      tribunal: "Audiencia de Sevilla (junio de 2022)",
+      descripcion: "Pieza de los ERE sobre ayudas a cinco empresas corcheras de la Sierra Norte de Sevilla. El exalcalde de Cazalla de la Sierra Ángel Rodríguez de la Borbolla, hermano del expresidente andaluz José Rodríguez de la Borbolla, fue condenado a año y medio y a devolver 8,4 millones.",
+      wiki: "Caso ERE de Andalucía",
+      fuentes: [
+        { titulo: "Condenan a un año y medio de cárcel a uno de los acusados en la pieza de las empresas del corcho", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/Condenan-a-un-ano-y-medio-de-carcel-a-uno-de-los-acusados-en-una-pieza-del-caso-ERE-de-Andalucia-por-ayudas-a-empresas-del-sector-del-corcho-de-la-Sierra-Norte", tipo: "sentencia" },
+        { titulo: "Caso ERE: año y medio de cárcel al exalcalde de Cazalla, hermano del expresidente socialista", medio: "The Objective", url: "https://theobjective.com/espana/2022-06-09/caso-ere-un-ano-y-medio-de-carcel-al-exalcalde-de-cazalla-hermano-del-expresidente-socialista-rodriguez-de-la-borbolla/", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "majestic",
+      nombre: "Caso Majestic (Casares)",
+      inicio: 2008,
+      ccaa: ["Andalucía"],
+      tribunal: "Audiencia Provincial de Málaga (2017) / Tribunal Supremo",
+      descripcion: "Sobornos de un grupo vinculado a mafias del este de Europa al Ayuntamiento de Casares (Málaga) para una urbanización. La Audiencia condenó al exalcalde de IU Juan Sánchez a 8 años y medio; el Supremo lo rebajó a 3 años y medio por fraude, cohecho y blanqueo.",
+      wiki: "Casares",
+      fuentes: [
+        { titulo: "El Tribunal Supremo condena a tres años y medio de prisión al exalcalde de Casares", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-tres-anos-y-medio-de-prision-al-exalcalde-de-Casares--Malaga--por-cohecho--blanqueo-y-fraude-en-la-contratacion", tipo: "sentencia" },
+        { titulo: "Casares mayor jailed for eight years for involvement in Majestic scandal", medio: "The Olive Press", url: "https://www.theolivepress.es/spain-news/2017/07/19/casares-mayor-jailed-for-eight-years-for-involvement-in-majestic-scandal-with-eastern-european-gangsters", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "mino",
+      nombre: "Contratos del Ayuntamiento de Miño",
+      inicio: 2015,
+      ccaa: ["Galicia"],
+      tribunal: "Audiencia Provincial de A Coruña (enero de 2026, por conformidad)",
+      descripcion: "Pagos de contratos municipales pese a los reparos del interventor en Miño (A Coruña) durante los gobiernos del PP entre 2003 y 2015. Los dos exalcaldes pactaron con la Fiscalía y aceptaron 4 años y medio de inhabilitación.",
+      wiki: "Miño",
+      fuentes: [
+        { titulo: "Os exalcaldes de Miño do PP aceptan cadansúas penas por prevaricación", medio: "El Salto", url: "https://www.elsaltodiario.com/a-coruna/os-exalcaldes-mino-do-pp-juan-antonio-maceiras-jesus-veiga-aceptan-cadansuas-penas-prevaricacion", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "bembrive",
+      nombre: "Caso de la sidra (Bembrive, Vigo)",
+      inicio: 2019,
+      ccaa: ["Galicia"],
+      tribunal: "Audiencia de Pontevedra (2022) / TSJ de Galicia",
+      descripcion: "El alcalde pedáneo de Bembrive fraccionó en contratos menores la compra de sidra para la fiesta de la parroquia durante años. Fue condenado a 12 años de inhabilitación por prevaricación; en diciembre de 2026 el Gobierno en funciones le concedió un indulto parcial, criticado por PP y BNG.",
+      wiki: "Bembrive",
+      fuentes: [
+        { titulo: "El TSXG confirma los 12 años de inhabilitación al alcalde pedáneo de Bembrive", medio: "CGPJ — TSJ Galicia", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Galicia/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-El-TSXG-confirma-los-12-anos-de-inhabilitacion-impuestos-al-alcalde-pedaneo-de-Bembrive--Vigo--por-prevaricar-al-adjudicar-contratos-para-la-fiesta-de-la-sidra", tipo: "sentencia" },
+        { titulo: "El Gobierno indulta al exalcalde pedáneo de Bembrive", medio: "elDiario.es", url: "https://www.eldiario.es/galicia/gobierno-indulta-exalcalde-pedaneo-bembrive-vigo-inhabilitado-prevaricacion-administrativa_1_13750896.html", tipo: "noticia" },
+        { titulo: "PP y BNG de Vigo rechazan el indulto parcial al exalcalde pedáneo de Bembrive", medio: "Moncloa.com", url: "https://www.moncloa.com/2026/12/21/indulto-bembrive-pp-bng-vigo-caballero-3491385/", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "navalcarnero_granito",
+      nombre: "Piezas de granito de Navalcarnero",
+      inicio: 2015,
+      ccaa: ["Madrid"],
+      tribunal: "Audiencia Provincial de Madrid — recurrible en casación",
+      descripcion: "Compra entre 2006 y 2009 de piezas históricas de granito por el Ayuntamiento de Navalcarnero sin procedimiento de contratación, fraccionando facturas. El exalcalde Baltasar Santos fue condenado a 4 años y 3 meses de inhabilitación por prevaricación.",
+      wiki: "Navalcarnero",
+      fuentes: [
+        { titulo: "La Audiencia Provincial de Madrid condena a un exalcalde de Navalcarnero por prevaricación en la compra de piezas históricas de granito", medio: "CGPJ — TSJ Madrid", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Madrid/Noticias-Judiciales-TSJ-Madrid/La-Audiencia-Provincial-de-Madrid-condena-a-un-exalcalde-de-Navalcarnero-por-prevaricacion-en-la-compra-de-piezas-historicas-de-granito", tipo: "sentencia" }
+      ]
+    },
+    {
+      id: "calasparra",
+      nombre: "Encierros taurinos de Calasparra",
+      inicio: 2021,
+      ccaa: ["Murcia"],
+      tribunal: "Juzgado de Caravaca de la Cruz / Audiencia Provincial de Murcia",
+      descripcion: "Presunta prevaricación y malversación en la contratación de los festejos taurinos de Calasparra entre 2017 y 2019, cuando José Vélez era alcalde. En noviembre de 2024 se abrió juicio oral y la Fiscalía pidió 8 años; Vélez, que llegó a liderar el PSOE murciano, niega los hechos.",
+      wiki: "José Vélez Fernández",
+      fuentes: [
+        { titulo: "El juez ordena la apertura de juicio oral al exalcalde de Calasparra y dos exconcejales", medio: "CGPJ — TSJ Murcia", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Oficina-de-Comunicacion/Archivo-de-notas-prensa/El-juez-ordena-la-apertura-de-juicio-oral-al-exalcalde-de-Calasparra-y-dos-exconcejales-por-prevaricacion-y-malversacion-en-los-encierros-taurinos", tipo: "informe" },
+        { titulo: "El juez abre juicio oral al líder del PSOE de la Región de Murcia y el fiscal le pide ocho años", medio: "Valencia Plaza", url: "https://valenciaplaza.com/valenciaplaza/eljuezabrejuiciooralalliderdelpsoedelaregionyelfiscallepideochoaosdecarcel", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "lloseta",
+      nombre: "Caso Lloseta",
+      inicio: 2012,
+      ccaa: ["Baleares"],
+      tribunal: "Juzgado de lo Penal n.º 6 de Palma (2015) — recurrida",
+      descripcion: "Licencias urbanísticas irregulares y contratación sin concurso de la gestión del teatro municipal de Lloseta (Mallorca). El alcalde Bernat Coll y tres concejales fueron condenados a 28 años de inhabilitación por cuatro delitos de prevaricación; Coll dejó el PSIB-PSOE antes del juicio.",
+      wiki: "Lloseta",
+      fuentes: [
+        { titulo: "El Juzgado de lo Penal 6 de Palma condena al alcalde de Lloseta y otras tres personas", medio: "CGPJ — TSJ Baleares", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-El-Juzgado-de-lo-Penal-6-de-Palma-condena-al-alcalde-de-Lloseta-y-otras-tres-personas", tipo: "sentencia" },
+        { titulo: "El alcalde de Lloseta se da de baja del PSIB y no será candidato", medio: "Última Hora", url: "https://www.ultimahora.es/noticias/part-forana/2015/01/29/143255/alcalde-lloseta-baja-del-psib-repetira-como-candidato.html", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "torredembarra",
+      nombre: "Caso Torredembarra",
+      inicio: 2014,
+      ccaa: ["Cataluña"],
+      tribunal: "Juzgado de lo Penal de Tarragona (2020) / Audiencia de Tarragona",
+      descripcion: "Adjudicaciones a dedo en el Ayuntamiento de Torredembarra, como los chiringuitos de la playa concedidos a un militante de CDC. La investigación destapó la trama del 3%. El exalcalde Daniel Masagué fue condenado y aceptó además 3 años y medio de inhabilitación en otra pieza.",
+      wiki: "Caso del 3%",
+      fuentes: [
+        { titulo: "Dos años de cárcel para el exalcalde de Torredembarra por adjudicar a dedo los chiringuitos", medio: "Diari de Tarragona", url: "https://www.diaridetarragona.com/costa/66096/dos-anos-de-carcel-para-el-exalcalde-de-torredembarra-por-adjudicar-a-dedo-los-chiringuitos-de-la-playa-20200611-0022-ehdt202006110022.html", tipo: "noticia" },
+        { titulo: "La Audiencia de Tarragona rebaja una condena al exalcalde de Torredembarra", medio: "Diari de Tarragona", url: "https://www.diaridetarragona.com/costa/199712/la-audiencia-de-tarragona-rebaja-una-condena-al-exalcalde-de-torredembarra-daniel-masague-gj19019258.html", tipo: "noticia" },
+        { titulo: "Torredembarra: 10 años del caso que destapó la trama del 3%", medio: "Diari de Tarragona", url: "https://www.diaridetarragona.com/costa/torredembarra-10-anos-del-caso-que-destapo-la-trama-del-3-KL20094709", tipo: "informe" }
+      ]
+    },
+    {
+      id: "efial",
+      nombre: "Caso Efial",
+      inicio: 2017,
+      ccaa: ["Cataluña","Nacional"],
+      tribunal: "Audiencia Nacional (noviembre de 2026) — recurrible",
+      descripcion: "Contratación concertada de la consultora Efial por ayuntamientos gobernados por Convergència, sin objetividad ni libre concurrencia. En noviembre de 2026 la Audiencia Nacional condenó al exalcalde de l'Ametlla de Mar a casi 2 años y a los de Ascó y Torredembarra a 6 meses.",
+      wiki: "Caso del 3%",
+      fuentes: [
+        { titulo: "L'Audiència Nacional condemna l'exalcalde de l'Ametlla de Mar a prop de dos anys de presó pel cas Efial", medio: "3Cat", url: "https://www.3cat.cat/3catinfo/laudiencia-nacional-condemna-lexalcalde-de-lametlla-de-mar-a-prop-de-dos-anys-de-preso-pel-cas-efial/noticia/3440547/", tipo: "noticia" },
+        { titulo: "La Audiencia Nacional condena a Andreu Martí a cerca de dos años de prisión", medio: "Diari Més", url: "https://www.diarimes.com/es/camp-tarragona/261117/audiencia-nacional-condena-andreu-marti-cerca-dos-anos-prision-caso-efial_243293.html", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "poniente",
+      nombre: "Caso Poniente (El Ejido)",
+      inicio: 2009,
+      ccaa: ["Andalucía"],
+      tribunal: "Audiencia Provincial de Almería (2023) — recurrida al Supremo",
+      descripcion: "Desvío de unos 58,8 millones a través de Elsur, la empresa mixta del Ayuntamiento de El Ejido. Tras nueve años de instrucción y año y medio de juicio, la Audiencia condenó a 32 de los 47 acusados, entre ellos el exalcalde Juan Enciso, a 5 años y 3 meses por malversación.",
+      wiki: "Caso Poniente",
+      fuentes: [
+        { titulo: "La Audiencia de Almería condena a 32 de los 47 acusados en el Caso Poniente", medio: "CGPJ — TSJ Andalucía", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Almeria-condena-a-32-de-los-47-acusados-en-el--Caso-Poniente--de-El-Ejido", tipo: "sentencia" },
+        { titulo: "Condenado a cinco años de cárcel el exalcalde de El Ejido por la malversación de 58,8 millones", medio: "elDiario.es", url: "https://www.eldiario.es/andalucia/almeria/condenado-cinco-anos-carcel-exalcalde-ejido-malversacion-58-8-millones_1_10084301.html", tipo: "noticia" }
+      ]
+    },
+    {
+      id: "arroyo",
+      nombre: "Caso Arroyo (Arroyo de la Encomienda)",
+      inicio: 2012,
+      ccaa: ["Castilla y León"],
+      tribunal: "Audiencia Provincial de Valladolid / Tribunal Supremo",
+      descripcion: "Trama urbanística en Arroyo de la Encomienda (Valladolid) con una constructora. El Supremo confirmó 3 años de prisión y 16 de inhabilitación para el alcalde José Manuel Méndez por cohecho y prevaricación.",
+      wiki: "Arroyo de la Encomienda",
+      fuentes: [
+        { titulo: "El Supremo confirma los tres años de prisión para el alcalde de Arroyo de la Encomienda", medio: "CGPJ — Poder Judicial", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-Supremo-confirma-los-tres-anos-de-prision-para-el-alcalde-de-Arroyo-de-la-Encomienda--Valladolid--por-prevaricacion", tipo: "sentencia" }
+      ]
     }
   ],
 
@@ -1470,7 +1672,8 @@ window.DATOS = {
     { id: "barcenas", nombre: "Luis Bárcenas", tipo: "politico", cargo: "Extesorero y exgerente del PP", ccaa: "Nacional", partidoActual: "NINGUNO",
       historial: [{"partido":"PP","hasta":2013}],
       casos: [
-        { caso: "gurtel", partido: "PP", estado: "condenado", firme: true, anio: 2020, detalle: "Condenado a 29 años de prisión en la Época I de Gürtel (confirmado por el Supremo en 2020)." }
+        { caso: "gurtel", partido: "PP", estado: "condenado", firme: true, anio: 2020, detalle: "Condenado a 29 años de prisión en la Época I de Gürtel (confirmado por el Supremo en 2020)." },
+        { caso: "papeles_barcenas", partido: "PP", estado: "condenado", firme: true, anio: 2024, detalle: "Condenado por delito fiscal por pagar en negro la reforma de Génova; el Supremo rebajó la pena de 2 años a 8 meses por las dilaciones." }
       ] },
     { id: "sepulveda", nombre: "Jesús Sepúlveda", tipo: "politico", cargo: "Exalcalde de Pozuelo de Alarcón", ccaa: "Madrid", partidoActual: "NINGUNO",
       historial: [{"partido":"PP"}],
@@ -1511,7 +1714,7 @@ window.DATOS = {
     { id: "rus", nombre: "Alfonso Rus", tipo: "politico", cargo: "Expresidente de la Diputación de Valencia", ccaa: "C. Valenciana", partidoActual: "NINGUNO",
       historial: [{"partido":"PP","hasta":2016}],
       casos: [
-        { caso: "taula", partido: "PP", estado: "condenado", firme: null, anio: 2023, detalle: "Condenado a 5 años por la contratación de 'zombis' en Imelsa; absuelto en la pieza del 'call center'. Otras piezas siguen abiertas." }
+        { caso: "taula", partido: "PP", estado: "condenado", firme: true, anio: 2023, detalle: "Condenado a 5 años y 14 de inhabilitación por la contratación de 'zombis' en Imelsa y Ciegsa; el Supremo confirmó la condena en lo esencial. Absuelto en la pieza del 'call center'. Otras piezas siguen abiertas." }
       ] },
     { id: "barbera", nombre: "Rita Barberá", tipo: "politico", cargo: "Exalcaldesa de Valencia y senadora", ccaa: "C. Valenciana", partidoActual: "MIXTO",
       historial: [{"partido":"PP","hasta":2016},{"partido":"MIXTO","desde":2016}],
@@ -2172,7 +2375,7 @@ window.DATOS = {
     { id: "benavent", nombre: "Marcos Benavent", tipo: "alto_cargo", vinculo: "PP", cargo: "Exgerente de Imelsa, «el yonqui del dinero»", ccaa: "C. Valenciana", partidoActual: "NINGUNO",
       historial: [],
       casos: [
-        { caso: "taula", partido: "NINGUNO", estado: "condenado", firme: null, anio: 2023, detalle: "Condenado a 5 años por la contratación de 'zombis' en Imelsa. Sus grabaciones destaparon el caso." }
+        { caso: "taula", partido: "NINGUNO", estado: "condenado", firme: true, anio: 2023, detalle: "Condenado a 5 años por la contratación de 'zombis' en Imelsa, confirmado por el Supremo. Sus grabaciones destaparon el caso." }
       ] },
     { id: "corbin", nombre: "José María Corbín", tipo: "familiar", vinculo: "PP", cargo: "Abogado, cuñado de Rita Barberá", ccaa: "C. Valenciana", partidoActual: "NINGUNO",
       historial: [],
@@ -2220,6 +2423,112 @@ window.DATOS = {
       historial: [],
       casos: [
         { caso: "mediador", partido: "NINGUNO", estado: "juicio", firme: null, anio: 2026, detalle: "Pendiente de juicio; las acusaciones le piden 11 años." }
+      ] },
+    { id: "celia_mayer", nombre: "Celia Mayer", tipo: "politico", cargo: "Exconcejala de Cultura del Ayuntamiento de Madrid", ccaa: "Madrid", partidoActual: "NINGUNO",
+      historial: [{"partido":"AHORAMADRID","desde":2015,"hasta":2019}],
+      casos: [
+        { caso: "open_tenis", partido: "AHORAMADRID", estado: "absuelto", firme: true, anio: 2023, detalle: "Absuelta de prevaricación y malversación; la Audiencia condenó al PP, que la había denunciado, a pagar las costas por temeridad." }
+      ] },
+    { id: "sanchez_mato", nombre: "Carlos Sánchez Mato", tipo: "politico", cargo: "Exconcejal de Economía y Hacienda del Ayuntamiento de Madrid", ccaa: "Madrid", partidoActual: "IU",
+      historial: [{"partido":"AHORAMADRID","desde":2015,"hasta":2019},{"partido":"IU"}],
+      casos: [
+        { caso: "open_tenis", partido: "AHORAMADRID", estado: "absuelto", firme: true, anio: 2023, detalle: "Absuelto de prevaricación y malversación; la Audiencia vio mala fe en la querella del PP." }
+      ] },
+    { id: "daniel_rivera", nombre: "Daniel Alberto Rivera", tipo: "alto_cargo", vinculo: "PSOE", cargo: "Ex alto cargo de la Consejería de Empleo de la Junta de Andalucía", ccaa: "Andalucía", partidoActual: "NINGUNO",
+      historial: [],
+      casos: [
+        { caso: "ere_surcolor", partido: "NINGUNO", estado: "condenado", firme: null, anio: 2025, detalle: "Uno de los dos exaltos cargos condenados en enero de 2025 (a 3 años y medio y 3 años de prisión)." }
+      ] },
+    { id: "antonio_fernandez_ere", nombre: "Antonio Fernández", tipo: "politico", cargo: "Exconsejero de Empleo de la Junta de Andalucía", ccaa: "Andalucía", partidoActual: "NINGUNO",
+      historial: [{"partido":"PSOE"}],
+      casos: [
+        { caso: "ere_surcolor", partido: "PSOE", estado: "absuelto", firme: null, anio: 2025, detalle: "Absuelto en esta pieza porque ya había sido condenado por los mismos hechos en otra (cosa juzgada)." }
+      ] },
+    { id: "antonio_maestre", nombre: "Antonio Maestre", tipo: "politico", cargo: "Exalcalde de Los Palacios y Villafranca", ccaa: "Andalucía", partidoActual: "NINGUNO",
+      historial: [{"partido":"PSOE"}],
+      casos: [
+        { caso: "ere_los_palacios", partido: "PSOE", estado: "condenado", firme: null, anio: 2024, detalle: "Condenado a 14 meses de prisión e inhabilitación por las ayudas al centro ecuestre." }
+      ] },
+    { id: "emilio_amuedo", nombre: "Emilio Amuedo", tipo: "politico", cargo: "Exalcalde de Los Palacios y Villafranca", ccaa: "Andalucía", partidoActual: "NINGUNO",
+      historial: [{"partido":"PSOE"}],
+      casos: [
+        { caso: "ere_los_palacios", partido: "PSOE", estado: "anulado", firme: null, anio: 2024, detalle: "Absuelto porque los delitos que se le atribuían habían prescrito." }
+      ] },
+    { id: "borbolla_cazalla", nombre: "Ángel Rodríguez de la Borbolla", tipo: "politico", cargo: "Exalcalde de Cazalla de la Sierra", ccaa: "Andalucía", partidoActual: "NINGUNO",
+      historial: [{"partido":"PSOE"}],
+      casos: [
+        { caso: "ere_corcho", partido: "PSOE", estado: "condenado", firme: null, anio: 2022, detalle: "Condenado a año y medio de prisión por prevaricación y malversación y a devolver 8,4 millones." }
+      ] },
+    { id: "juan_sanchez_casares", nombre: "Juan Sánchez", tipo: "politico", cargo: "Exalcalde de Casares", ccaa: "Andalucía", partidoActual: "NINGUNO",
+      historial: [{"partido":"IU"}],
+      casos: [
+        { caso: "majestic", partido: "IU", estado: "condenado", firme: true, anio: 2019, detalle: "Condenado por el Supremo a 3 años y medio por fraude, cohecho y blanqueo; la Audiencia le había impuesto 8 años y medio." }
+      ] },
+    { id: "maceiras", nombre: "Juan Antonio Maceiras", tipo: "politico", cargo: "Exalcalde de Miño", ccaa: "Galicia", partidoActual: "NINGUNO",
+      historial: [{"partido":"PP"}],
+      casos: [
+        { caso: "mino", partido: "PP", estado: "condenado", firme: true, anio: 2026, detalle: "Aceptó en enero de 2026 una pena de 4 años y medio de inhabilitación tras pactar con la Fiscalía." }
+      ] },
+    { id: "jesus_veiga", nombre: "Jesús Veiga", tipo: "politico", cargo: "Exalcalde de Miño", ccaa: "Galicia", partidoActual: "NINGUNO",
+      historial: [{"partido":"PP"}],
+      casos: [
+        { caso: "mino", partido: "PP", estado: "condenado", firme: true, anio: 2026, detalle: "Aceptó 16 meses de prisión (suspendidos) y 4 años y medio de inhabilitación." }
+      ] },
+    { id: "marcos_castro", nombre: "Marcos Castro", tipo: "politico", cargo: "Exalcalde pedáneo de Bembrive (Vigo)", ccaa: "Galicia", partidoActual: "PSOE",
+      historial: [{"partido":"PSOE"}],
+      casos: [
+        { caso: "bembrive", partido: "PSOE", estado: "condenado", firme: true, anio: 2022, detalle: "Condenado a 12 años de inhabilitación por prevaricación continuada; indulto parcial del Gobierno en diciembre de 2026." }
+      ] },
+    { id: "baltasar_santos", nombre: "Baltasar Santos", tipo: "politico", cargo: "Exalcalde de Navalcarnero", ccaa: "Madrid", partidoActual: "NINGUNO",
+      historial: [{"partido":"PP","hasta":2015}],
+      casos: [
+        { caso: "navalcarnero_granito", partido: "PP", estado: "condenado", firme: false, anio: 2025, detalle: "Condenado a 4 años y 3 meses de inhabilitación por prevaricación continuada; la Fiscalía pedía 10. Aguirre le apartó en 2015 por ocultar sus imputaciones." }
+      ] },
+    { id: "pepe_velez", nombre: "José Vélez", tipo: "politico", cargo: "Exalcalde de Calasparra y ex secretario general del PSOE de la Región de Murcia", ccaa: "Murcia", partidoActual: "PSOE",
+      historial: [{"partido":"PSOE"}],
+      casos: [
+        { caso: "calasparra", partido: "PSOE", estado: "juicio", firme: null, anio: 2024, detalle: "Juicio oral abierto en noviembre de 2024; la Fiscalía pide 8 años. Otra causa sobre las fiestas de 2017 y 2019 se archivó en 2025 y en 2026 se reabrió una tercera por fraccionar contratos." }
+      ] },
+    { id: "bernat_coll", nombre: "Bernat Coll", tipo: "politico", cargo: "Exalcalde de Lloseta", ccaa: "Baleares", partidoActual: "NINGUNO",
+      historial: [{"partido":"PSOE","hasta":2015}],
+      casos: [
+        { caso: "lloseta", partido: "PSOE", estado: "condenado", firme: null, anio: 2015, detalle: "Condenado en primera instancia a 28 años de inhabilitación por cuatro delitos de prevaricación; recurrió. Dejó el PSIB-PSOE en 2015." }
+      ] },
+    { id: "masague", nombre: "Daniel Masagué", tipo: "politico", cargo: "Exalcalde de Torredembarra", ccaa: "Cataluña", partidoActual: "NINGUNO",
+      historial: [{"partido":"CDC"}],
+      casos: [
+        { caso: "torredembarra", partido: "CDC", estado: "condenado", firme: null, anio: 2021, detalle: "Condenado por adjudicar a dedo los chiringuitos (la Audiencia rebajó la pena a 4 meses y medio); en 2021 aceptó 3 años y medio de inhabilitación en otra pieza." },
+        { caso: "efial", partido: "CDC", estado: "condenado", firme: false, anio: 2026, detalle: "Condenado a 6 meses en noviembre de 2026. Recurrible." }
+      ] },
+    { id: "andreu_marti", nombre: "Andreu Martí", tipo: "politico", cargo: "Exalcalde de l'Ametlla de Mar", ccaa: "Cataluña", partidoActual: "NINGUNO",
+      historial: [{"partido":"CDC"}],
+      casos: [
+        { caso: "efial", partido: "CDC", estado: "condenado", firme: false, anio: 2026, detalle: "Condenado en noviembre de 2026 a 1 año y 11 meses por prevaricación y fraude. Niega haber cobrado comisiones." }
+      ] },
+    { id: "rafael_vidal", nombre: "Rafael Vidal", tipo: "politico", cargo: "Exalcalde de Ascó", ccaa: "Cataluña", partidoActual: "NINGUNO",
+      historial: [{"partido":"CDC"}],
+      casos: [
+        { caso: "efial", partido: "CDC", estado: "condenado", firme: false, anio: 2026, detalle: "Condenado a 6 meses en noviembre de 2026. Recurrible." }
+      ] },
+    { id: "enciso", nombre: "Juan Enciso", tipo: "politico", cargo: "Exalcalde de El Ejido", ccaa: "Andalucía", partidoActual: "NINGUNO",
+      historial: [{"partido":"PP"},{"partido":"PAL"}],
+      casos: [
+        { caso: "poniente", partido: "PAL", estado: "condenado", firme: false, anio: 2023, detalle: "Condenado a 5 años y 3 meses por malversación; recurrió al Supremo. Fue alcalde por el PP, que le expulsó, y después fundó el Partido de Almería, con el que gobernaba al ser detenido en 2009." }
+      ] },
+    { id: "jm_mendez", nombre: "José Manuel Méndez", tipo: "politico", cargo: "Exalcalde de Arroyo de la Encomienda", ccaa: "Castilla y León", partidoActual: "NINGUNO",
+      historial: [],
+      casos: [
+        { caso: "arroyo", partido: "NINGUNO", estado: "condenado", firme: true, anio: 2016, detalle: "Condenado a 3 años de prisión y 16 de inhabilitación por cohecho y prevaricación; el Supremo lo confirmó. No consta su partido en las fuentes consultadas." }
+      ] },
+    { id: "fernandez_linares", nombre: "Francisco Fernández Liñares", tipo: "alto_cargo", vinculo: "PSOE", cargo: "Expresidente de la Confederación Hidrográfica Miño-Sil (nombrado en 2008)", ccaa: "Galicia", partidoActual: "NINGUNO",
+      historial: [],
+      casos: [
+        { caso: "pokemon", partido: "NINGUNO", estado: "condenado", firme: true, anio: 2022, detalle: "Condenado por el Supremo a 4 años y medio por cohecho continuado y 8 y medio de inhabilitación por prevaricación." }
+      ] },
+    { id: "caturla", nombre: "Máximo Caturla", tipo: "alto_cargo", vinculo: "PP", cargo: "Exconsejero delegado de Ciegsa (Generalitat Valenciana)", ccaa: "C. Valenciana", partidoActual: "NINGUNO",
+      historial: [],
+      casos: [
+        { caso: "taula", partido: "NINGUNO", estado: "condenado", firme: true, anio: 2024, detalle: "Condenado en la pieza de las contrataciones irregulares de Imelsa y Ciegsa; el Supremo confirmó la sentencia." }
       ] }
   ]
 };
